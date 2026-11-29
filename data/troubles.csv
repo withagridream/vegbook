@@ -178,3 +178,5 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 181,着色不良,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
 182,先端部の葉の屈曲・葉の巻き,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
 183,うどんこ病,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
+184,尻細り果,\N,growing,13,\N,ja,0,公的資料から出典つきで入力
+185,うどんこ病,\N,growing,13,\N,ja,0,公的資料から出典つきで入力
