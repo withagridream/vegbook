@@ -175,3 +175,6 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 178,落花・着果不良,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
 179,花落ち,\N,growing,19,\N,ja,0,公的資料から出典つきで入力
 180,曲がり果（不整形果）,\N,growing,13,\N,ja,0,公的資料から出典つきで入力
+181,着色不良,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
+182,先端部の葉の屈曲・葉の巻き,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
+183,うどんこ病,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
