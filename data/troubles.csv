@@ -285,3 +285,4 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 288,品質が低下する（キセニア現象）,\N,growing,20,\N,ja,0,公的資料から出典つきで入力
 289,食害,\N,growing,20,\N,ja,0,公的資料から出典つきで入力
 290,黄化,\N,growing,43,\N,ja,0,公的資料から出典つきで入力
+291,葉の巻き,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
