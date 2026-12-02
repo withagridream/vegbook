@@ -123,6 +123,8 @@ troubles ── trouble_causes ── causes ── cause_conditions   （作物
 
 `alias`（利用者の言い回し）→ `symptom`（正式な症状名）。`vegbook_trouble` / `vegbook_ask` の症状検索で使う。
 
+方針：言い換えは、原文の症状名と同じ症状の言い方違い（1対1）だけを置く。別の症状・病名・原因へ橋渡しする言い換えは置かない。同じ `alias` が複数の `symptom` に当たってよい（作物ごとに原文の語が違う場合。例：とう立ち→抽だい／抽台）。一意制約は `(alias, symptom)`。
+
 ### questions（検収の問い）
 
 `qtype`：`why`=原因 / `how`=方法 / `what`=事実 / `reason`=方法の理由。`expected_terms`=原因の名前に含まれていてほしい語（`;`区切り・2文字以上）、

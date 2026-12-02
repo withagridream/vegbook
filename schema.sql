@@ -370,8 +370,9 @@ CREATE INDEX idx_data_issues_table ON data_issues(table_name, row_key);
 -- ── 症状の言い換え表（利用者の言い回し → 正式な症状名）。data/trouble_aliases.csv ──
 CREATE TABLE trouble_aliases (
     id      INTEGER PRIMARY KEY,
-    alias   TEXT NOT NULL UNIQUE,
-    symptom TEXT NOT NULL
+    alias   TEXT NOT NULL,
+    symptom TEXT NOT NULL,
+    UNIQUE (alias, symptom)   -- 同じ言い回しが複数の正式名に当たってよい（例：とう立ち→抽だい・抽台）
 );
 
 -- ── RAG用の文章（build_db.py が上記の表から生成する。CSVは持たない）──
