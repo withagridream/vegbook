@@ -319,13 +319,17 @@ def _cause_detail(conn: sqlite3.Connection, trouble_id: int, row: sqlite3.Row, c
         rems.append({'kind': m['kind'], 'text': m['text'], 'caution': m['caution'],
                      'uses_pesticide': bool(m['uses_pesticide']), 'source': source_info(conn, m['source_id']),
                      'provisional': bool(m['provisional']), 'wisdom': bool(m['wisdom'])})
-    return {
+    out = {
         'cause': row['name'], 'category': row['category'],
         'evidence_count': evidence,                 # 根拠にできる出典の件数（仮の行・根拠に使えない出典は数えない。0なら裏付けなし）
         'sources': sources or UNSOURCED,
         'provisional': bool(row['provisional']) or bool(row['tc_provisional']),
         'conditions': conds, 'remedies': rems,
     }
+    # 出典に書かれた言い方（「考えられている」「といわれている」など）。ある場合だけ返す
+    if 'likelihood_note' in row.keys() and row['likelihood_note']:
+        out['likelihood_note'] = row['likelihood_note']
+    return out
 
 
 def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = None,
@@ -367,7 +371,8 @@ def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = 
     issues = load_row_issues(conn, 'crops')
     for _, _, t in scored[:limit]:
         causes = conn.execute(
-            '''SELECT c.*, tc.cause_id, MIN(tc.provisional) AS tc_provisional, MIN(tc.crop_id) AS crop_id
+            '''SELECT c.*, tc.cause_id, MIN(tc.provisional) AS tc_provisional, MIN(tc.crop_id) AS crop_id,
+                      MIN(tc.likelihood_note) AS likelihood_note
                FROM trouble_causes tc JOIN causes c ON c.id = tc.cause_id
                WHERE tc.trouble_id = ? GROUP BY tc.cause_id ORDER BY tc.cause_id''', (t['id'],)).fetchall()
         # 作物の文章欄の印を引き継ぐ（文章欄から機械的に拾った仮の困りごとだけ。出典つきの行は文章欄に依らない）
