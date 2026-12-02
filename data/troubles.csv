@@ -176,7 +176,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 179,花落ち,\N,growing,19,\N,ja,0,公的資料から出典つきで入力
 180,曲がり果（不整形果）,\N,growing,13,\N,ja,0,公的資料から出典つきで入力
 181,着色不良,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
-182,先端部の屈曲・葉の巻き,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
+182,先端部の屈曲,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
 183,うどんこ病,\N,growing,1,\N,ja,0,公的資料から出典つきで入力
 184,尻細り果,\N,growing,13,\N,ja,0,公的資料から出典つきで入力
 185,うどんこ病,\N,growing,13,\N,ja,0,公的資料から出典つきで入力
@@ -236,7 +236,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 239,発芽不良,\N,growing,3,\N,ja,0,公的資料から出典つきで入力
 240,生育不良,\N,growing,3,\N,ja,0,公的資料から出典つきで入力
 241,黄化症状,\N,growing,3,\N,ja,0,公的資料から出典つきで入力
-242,黄白色化・黄化,\N,growing,43,\N,ja,0,公的資料から出典つきで入力
+242,黄白色化,\N,growing,43,\N,ja,0,公的資料から出典つきで入力
 243,生育不良,\N,growing,43,\N,ja,0,公的資料から出典つきで入力
 244,抽だい,\N,growing,42,\N,ja,0,公的資料から出典つきで入力
 245,チップバーン,\N,growing,42,\N,ja,0,公的資料から出典つきで入力
@@ -245,7 +245,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 248,白さび病,\N,growing,10,\N,ja,0,公的資料から出典つきで入力
 249,べと病,\N,growing,10,\N,ja,0,公的資料から出典つきで入力
 250,抽台,\N,growing,10,\N,ja,0,公的資料から出典つきで入力
-251,着色,\N,growing,55,\N,ja,0,公的資料から出典つきで入力
+251,着色し、品質低下を招く,\N,growing,55,\N,ja,0,公的資料から出典つきで入力
 252,裂果,\N,growing,17,\N,ja,0,公的資料から出典つきで入力
 253,斑点病,\N,growing,17,\N,ja,0,公的資料から出典つきで入力
 254,着果不良,\N,growing,17,\N,ja,0,公的資料から出典つきで入力
@@ -284,3 +284,4 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 287,雌穂が小型化する,\N,growing,20,\N,ja,0,公的資料から出典つきで入力
 288,品質が低下する（キセニア現象）,\N,growing,20,\N,ja,0,公的資料から出典つきで入力
 289,食害,\N,growing,20,\N,ja,0,公的資料から出典つきで入力
+290,黄化,\N,growing,43,\N,ja,0,公的資料から出典つきで入力

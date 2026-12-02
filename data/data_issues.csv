@@ -457,3 +457,9 @@ id,table_name,row_key,column_name,issue,action
 456,crops,name=玉ねぎ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
 457,crops,name=ネギ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
 458,crops,name=白菜,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+459,trouble_causes,id=191,locator,原文表記は「収獲期」（出典10の表）。「収穫期」の誤記と判断,note
+460,causes,id=106,name,原因名は原文表記「収獲期」のまま。「収穫期」の誤記と判断,note
+461,trouble_causes,id=211,locator,原文表記は「すでにに」（p.66）。「すでに」の重複と判断,note
+462,trouble_causes,id=251,locator,原文表記は「晩生種はど」（p.162）。「晩生種ほど」の誤植と判断,note
+463,trouble_causes,id=382,locator,原文表記は「ホウソ」（p.154）。「ホウ素」の誤植と判断,note
+464,causes,id=271,name,原因名は原文表記「ホウソ」のまま。「ホウ素」の誤植と判断,note
