@@ -465,7 +465,21 @@ _PLAIN_STOPWORDS = ('どうして', 'なぜ', '原因', '理由', '対策', '方
 _PLAIN_TAILS = ('くなってしまう', 'くなってきた', 'くなった', 'くなる', 'くなり', 'になる', 'になった', 'ない', 'なる', 'った', 'る', 'い', 'く', 'た')
 # 「〜ない」で問われたときに、文の中の語の直後に期待する悪い方向の印
 _PLAIN_BAD_MARKS = ('ず', 'ない', '悪', '遅', '少な', '落ち', '不良', '低下', '止ま', '停滞')
+_PLAIN_PARTICLES = 'がをはにでのともやへ'
 _PLAIN_SPLIT_RE = re.compile(r'(?<=[一-龥ァ-ヴー])[がをはにでのともやへ]|[、。,.!?！？\s]+')
+
+
+def _strip_particles(tok: str) -> str:
+    """語の前後に余った助詞だけを落とす。語そのものの先頭・末尾の文字は削らない（「とう立ちする」はそのまま）。
+
+    助詞だけからなる語（「は」「のは」）は空にする。語の末尾に助詞が続くとき（「枯れるのは」）は、2文字以上残る範囲で落とす。
+    語の先頭の助詞は、作物名の直後のもの（「ふきの葉」の「の」）を作物名の側で一緒に外しているので、ここでは落とさない。
+    """
+    if all(c in _PLAIN_PARTICLES for c in tok):
+        return ''
+    while len(tok) > 2 and tok[-1] in _PLAIN_PARTICLES:
+        tok = tok[:-1]
+    return tok
 
 
 def _plain_terms(conn: sqlite3.Connection, query: str) -> list[tuple[str, bool]]:
@@ -475,19 +489,21 @@ def _plain_terms(conn: sqlite3.Connection, query: str) -> list[tuple[str, bool]]
     """
     import unicodedata
     t = unicodedata.normalize('NFKC', query)
-    # 作物名（別名を含む）を長いものから区切りに置き換える
+    # 作物名（別名を含む）を長いものから区切りに置き換える。直後の助詞（「ふきの」の「の」など）も一緒に外す
     try:
         aliases = sorted({r['alias'] for r in conn.execute('SELECT alias FROM crop_aliases') if len(r['alias']) >= 2},
                          key=len, reverse=True)
     except sqlite3.OperationalError:
         aliases = []
     for a in aliases:
-        t = t.replace(a, '、')
+        t = re.sub(f'{re.escape(a)}[{_PLAIN_PARTICLES}]?', '、', t)   # 作物名と直後の助詞（「フキの」の「の」）
+        for v in kana_variants(a)[1:]:   # ひらがな↔カタカナの書き分け（「ふき」と「フキ」）。ひらがなの語の途中は外さない
+            t = re.sub(f'(?:(?<![ぁ-ゖ])|(?<=[のとやに])){re.escape(v)}(?:[{_PLAIN_PARTICLES}]|(?![ぁ-ゖ]))', '、', t)
     for w in sorted(_PLAIN_STOPWORDS, key=len, reverse=True):
         t = t.replace(w, '、')
     terms: list[tuple[str, bool]] = []
     for tok in _PLAIN_SPLIT_RE.split(t):
-        tok = tok.strip('がをはにでのともやへ')
+        tok = _strip_particles(tok)
         if not tok:
             continue
         neg = False

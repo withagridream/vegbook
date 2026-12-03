@@ -375,9 +375,9 @@ CREATE TABLE trouble_aliases (
     UNIQUE (alias, symptom)   -- 同じ言い回しが複数の正式名に当たってよい（例：とう立ち→抽だい・抽台）
 );
 
--- ── 話し言葉の言い換え（表示専用）。data/plain_texts.csv ──
+-- ── 話し言葉の言い換え（表示と症状検索の入口）。data/plain_texts.csv ──
 -- 出典の原文（trouble_causes.likelihood_note・locator など）を、利用者向けにやさしい言葉へ置き直した文。
--- 根拠ではない（根拠は元の行の出典と引用箇所）。検索（search_troubles・chunks）には使わない。
+-- 根拠ではない（根拠は元の行の出典と引用箇所）。chunks・chunks_fts（全文検索）には入れない。症状検索（search_troubles）の入口にだけ使う（照合済み reviewed=1 のみ）。
 -- 表示のとき、原文の引用より先に出し、「言い換え・根拠は下の引用」と分かるようにする。
 CREATE TABLE plain_texts (
     id           INTEGER PRIMARY KEY,
