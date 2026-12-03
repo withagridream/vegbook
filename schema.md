@@ -125,6 +125,20 @@ troubles ── trouble_causes ── causes ── cause_conditions   （作物
 
 方針：言い換えは、原文の症状名と同じ症状の言い方違い（1対1）だけを置く。別の症状・病名・原因へ橋渡しする言い換えは置かない。同じ `alias` が複数の `symptom` に当たってよい（作物ごとに原文の語が違う場合。例：とう立ち→抽だい／抽台）。一意制約は `(alias, symptom)`。
 
+### plain_texts（話し言葉の言い換え）
+
+出典の原文を、やさしい言葉に置き直した文。**原文の言い換えであって根拠ではない**（根拠は対象の行の出典と `locator`）。検索（`search_troubles`・chunks）には使わず、表示だけに使う。
+
+| カラム | 説明 |
+|---|---|
+| `target_table` / `target_id` | 対象の表と行の id（今回は `trouble_causes` のみ。存在はビルドが検査） |
+| `text` | 話し言葉の文（原文にないことを足さない） |
+| `lang` | `ja` |
+| `reviewed` | 原文との照合が済んだら1 |
+| `note` | 任意（原文が例示・限定付きなどの注意） |
+
+`(target_table, target_id, lang)` は1行だけ。`vegbook_trouble` / `vegbook_ask` の原因の項目に `plain`（文・`reviewed`・`source_id`・`locator`）と `plain_note` として出る。
+
 ### questions（検収の問い）
 
 `qtype`：`why`=原因 / `how`=方法 / `what`=事実 / `reason`=方法の理由。`expected_terms`=原因の名前に含まれていてほしい語（`;`区切り・2文字以上）、

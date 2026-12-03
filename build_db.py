@@ -42,6 +42,8 @@ CAUTION_PHRASES: tuple[str, ...] = ('ラベルの適用作物', 'registered crop
 # 関門：provisional=0（正式な行）に使う出典は、根拠に使える出典（sources.usable_as_evidence=1）に限り、
 # 引用箇所（locator）が必須。統計データの出典（kind='statistics'）はこれらの表の根拠に使えない。親の行が仮なら子も仮
 GATED_TABLES: tuple[str, ...] = ('crop_storage', 'trouble_causes', 'cause_conditions', 'remedies')
+# plain_texts（話し言葉の言い換え）が指せる表。表示だけに使い、chunks（検索）には入れない
+PLAIN_TARGETS: tuple[str, ...] = ('trouble_causes',)
 
 
 def load_csv(conn: sqlite3.Connection, table: str, path: Path) -> int:
@@ -91,6 +93,15 @@ def check_gate(conn: sqlite3.Connection) -> list[str]:
             'JOIN troubles t ON t.id = tc.trouble_id JOIN causes c ON c.id = tc.cause_id '
             'WHERE tc.provisional = 0 AND (t.provisional = 1 OR c.provisional = 1)'):
         bad.append(f'trouble_causes id={r["id"]}: provisional=0 なのに親が仮（troubles.provisional={r["tp"]}・causes.provisional={r["cp"]}）')
+    # 話し言葉の言い換え（plain_texts）：対象の行が存在すること。農薬の語を含まないこと（言い換えに薬剤は書かない）
+    for r in conn.execute('SELECT id, target_table, target_id, text FROM plain_texts'):
+        if r['target_table'] not in PLAIN_TARGETS:
+            bad.append(f'plain_texts id={r["id"]}: 対象の表（{r["target_table"]}）が未対応')
+            continue
+        if not conn.execute(f'SELECT 1 FROM {r["target_table"]} WHERE id = ?', (r['target_id'],)).fetchone():  # noqa: S608
+            bad.append(f'plain_texts id={r["id"]}: 対象の行がない（{r["target_table"]} id={r["target_id"]}）')
+        if any(w in r['text'] for w in PESTICIDE_TERMS + PESTICIDE_WEAK_TERMS):
+            bad.append(f'plain_texts id={r["id"]}: 言い換えに農薬・薬剤の語を入れない')
     for t in ('remedies', 'cause_conditions'):
         for r in conn.execute(
                 f'SELECT x.id FROM {t} x JOIN causes c ON c.id = x.cause_id '  # noqa: S608

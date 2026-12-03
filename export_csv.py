@@ -23,7 +23,7 @@ TABLES: list[str] = [
     'glossary', 'climate_monthly', 'harvest_stats',
     'sources', 'crop_field_sources', 'dataset_sources', 'crop_aliases',
     'crop_soil', 'crop_storage', 'troubles', 'causes', 'trouble_causes',
-    'cause_conditions', 'remedies', 'questions', 'data_issues', 'trouble_aliases',
+    'cause_conditions', 'remedies', 'questions', 'data_issues', 'trouble_aliases', 'plain_texts',
 ]
 
 # 並び順（主キー）。複合主キーのテーブルだけ指定する

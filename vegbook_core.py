@@ -389,6 +389,22 @@ def _crop_value(conn: sqlite3.Connection, crop_id: int | None, field: str) -> fl
     return None
 
 
+PLAIN_NOTE = '「plain」は出典の原文を話し言葉に言い換えた文で、根拠ではありません。根拠は sources と、各 plain の locator（原文の引用と頁）です。'
+
+
+def _plain_texts(conn: sqlite3.Connection, trouble_id: int, cause_id: int) -> list[dict]:
+    """この（症状, 原因）に付く trouble_causes の行ごとの、話し言葉の言い換え文。古いDB（plain_texts がない）でも動く。"""
+    try:
+        rows = conn.execute(
+            "SELECT p.text, p.reviewed, tc.source_id, tc.locator FROM plain_texts p JOIN trouble_causes tc "
+            "ON p.target_table = 'trouble_causes' AND p.target_id = tc.id "
+            "WHERE tc.trouble_id = ? AND tc.cause_id = ? AND p.lang = 'ja' ORDER BY tc.id",
+            (trouble_id, cause_id)).fetchall()
+    except sqlite3.OperationalError:
+        return []
+    return [{'text': r['text'], 'reviewed': bool(r['reviewed']), 'source_id': r['source_id'], 'locator': r['locator']} for r in rows]
+
+
 def _cause_detail(conn: sqlite3.Connection, trouble_id: int, row: sqlite3.Row, crop_id: int | None,
                   trouble_provisional: bool = True) -> dict:
     cid = row['cause_id']
@@ -427,6 +443,11 @@ def _cause_detail(conn: sqlite3.Connection, trouble_id: int, row: sqlite3.Row, c
         'provisional': bool(row['provisional']) or bool(row['tc_provisional']),
         'conditions': conds, 'remedies': rems,
     }
+    # 話し言葉の言い換え（plain_texts。表示専用・根拠ではない）。ある場合だけ返す。検索には使わない
+    plain = _plain_texts(conn, trouble_id, cid)
+    if plain:
+        out['plain'] = plain
+        out['plain_note'] = PLAIN_NOTE
     # 出典に書かれた言い方（「考えられている」「といわれている」など）。ある場合だけ返す
     if 'likelihood_note' in row.keys() and row['likelihood_note']:
         out['likelihood_note'] = row['likelihood_note']

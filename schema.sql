@@ -375,6 +375,21 @@ CREATE TABLE trouble_aliases (
     UNIQUE (alias, symptom)   -- 同じ言い回しが複数の正式名に当たってよい（例：とう立ち→抽だい・抽台）
 );
 
+-- ── 話し言葉の言い換え（表示専用）。data/plain_texts.csv ──
+-- 出典の原文（trouble_causes.likelihood_note・locator など）を、利用者向けにやさしい言葉へ置き直した文。
+-- 根拠ではない（根拠は元の行の出典と引用箇所）。検索（search_troubles・chunks）には使わない。
+-- 表示のとき、原文の引用より先に出し、「言い換え・根拠は下の引用」と分かるようにする。
+CREATE TABLE plain_texts (
+    id           INTEGER PRIMARY KEY,
+    target_table TEXT NOT NULL CHECK (target_table IN ('trouble_causes')),   -- 対象の表（今回は trouble_causes のみ。remedies など将来足す）
+    target_id    INTEGER NOT NULL,                                          -- 対象の行の id（存在するかは build_db.py が検査）
+    text         TEXT NOT NULL CHECK (trim(text) <> ''),
+    lang         TEXT NOT NULL DEFAULT 'ja' CHECK (lang IN ('ja','en')),
+    reviewed     INTEGER NOT NULL DEFAULT 0 CHECK (reviewed IN (0,1)),      -- 原文との照合が済んだら1
+    note         TEXT,
+    UNIQUE (target_table, target_id, lang)
+);
+
 -- ── vegbook_ask が全文検索で引く文章（build_db.py が上記の表から生成する。CSVは持たない）──
 CREATE TABLE chunks (
     id             INTEGER PRIMARY KEY,
