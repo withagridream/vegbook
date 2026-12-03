@@ -471,6 +471,7 @@ id,table_name,row_key,column_name,issue,action
 470,causes,id=434,name,原因名だけでは主語が読めない（収穫が遅過ぎる）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
 471,causes,id=435,name,原因名だけでは主語が読めない（植え付けが浅い）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
 472,troubles,id=405,symptom,原文に終止形がなく連用形のまま,note
+473,causes,id=480,name,原因名だけでは主語が読めない（基肥量が多すぎる）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
 474,causes,id=472,name,原文表記は「草勢低下した場、」（p.78）。「場合」の脱落と判断,note
 475,causes,id=516,name,原文表記は「ホウソ」（p.95）。「ホウ素」の誤植と判断,note
 476,troubles,id=439,symptom,原文に終止形がなく連用形のまま,note
@@ -478,4 +479,5 @@ id,table_name,row_key,column_name,issue,action
 478,troubles,id=466,symptom,原文に終止形がなく連用形のまま,note
 479,troubles,id=468,symptom,原文に終止形がなく連用形のまま,note
 480,causes,id=526,name,原因名だけでは主語が読めない（硬化期から横ネット発生期までの灌水）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
-481,troubles,id=476,symptom,原文の見出しは「肩ふくらみ果」、本文は「片ふくらみ果」。本文の表記のまま,note
+481,troubles,id=458,symptom,p.95の見出しは「肩ふくらみ果」、同じ項の本文は「片ふくらみ果」。同じ症状として458にまとめた,note
+482,troubles,id=474,symptom,p.77のウリノメイガ「葉をつづり合わせたり」は症状名として入れていない。原文が連用形「〜たり」で言い切りの形がないため。この行の「芽基部の中に潜り込んで食害」も原文は「食害したり」と連用形のまま,note
