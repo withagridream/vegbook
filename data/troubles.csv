@@ -459,6 +459,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 462,苗が老化しやすい,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
 463,活着を阻害する,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
 464,活着不良,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
-465,雌花が飛んだり雌花の質が低下する,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
+465,雌花の質が低下する,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
 466,果皮の薄い大玉となり,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
 467,小玉となる,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
+468,雌花が飛んだり,\N,growing,36,\N,ja,0,公的資料から出典つきで入力
