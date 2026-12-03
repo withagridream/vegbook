@@ -487,3 +487,8 @@ id,table_name,row_key,column_name,issue,action
 486,causes,id=552,name,原因名の主語を補った（原文の連続した語「円（親指と人指し指で作った円）の大きさまでに行なう。それ以上の大きさ」）。長めの原因名のまま。一括変換で扱う,note
 487,troubles,id=505,symptom,原文に終止形がなく連用形のまま,note
 488,troubles,id=484,symptom,原文（p.110）に害虫名がない,note
+489,troubles,id=521,symptom,原文に終止形がなく連用形のまま,note
+490,troubles,id=523,symptom,原文に終止形がなく連用形のまま,note
+491,troubles,id=518,symptom,原文（p.322）に症状の記述がなく、病名を症状名にした。原因は「発生が多い」条件（涼しい時期・酸性土壌）,note
+492,troubles,id=519,symptom,病名を症状名にした。原文（p.322）の症状の記述は「葉は萎凋枯死する」（520）で、この行は病原菌の持ち込みを原因にした,note
+493,troubles,id=528,symptom,原文（p.322）は害虫名と「寄生する」だけで、被害の症状の記述がない。原因は害虫名（既存の458）,note
