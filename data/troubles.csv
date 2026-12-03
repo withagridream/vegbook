@@ -399,7 +399,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 402,裂球,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 403,裂皮,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 404,凍害,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
-405,球の充実が充分でない,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+405,球の充実が充分でなく,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 406,貯蔵中の減量も大きく,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 407,腐敗も多い,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 408,初期生育が劣り,\N,growing,27,\N,ja,0,公的資料から出典つきで入力

@@ -468,3 +468,6 @@ id,table_name,row_key,column_name,issue,action
 467,troubles,id=408,symptom,原文に終止形がない（「遅れると初期生育が劣り、風害や乾燥に弱くなる」）ため、連用形のまま,note
 468,troubles,id=410,symptom,原文に終止形がない（「連続して行うと球皮が破れ、商品価値を低下させる」）ため、連用形のまま,note
 469,troubles,id=406,symptom,原文に終止形がない（「貯蔵中の減量も大きく腐敗も多い」）ため、連用形のまま,note
+470,causes,id=434,name,原因名だけでは主語が読めない（収穫が遅過ぎる）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
+471,causes,id=435,name,原因名だけでは主語が読めない（植え付けが浅い）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
+472,troubles,id=405,symptom,原文に終止形がなく連用形のまま,note
