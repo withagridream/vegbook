@@ -219,10 +219,12 @@ Today's vegbook is a "field guide". 2.0 adds a layer on top of it: **"what can I
 
 ## License
 
-The source of truth for data sources is `data/sources.csv` (`usable_as_evidence` says whether a source may back a value).
+The source of truth for data sources is `data/sources.csv` (`usable_as_evidence` says whether a source may back a value). Rows with sources among troubles, causes and remedies (349 troubles) are based on pages and quoted passages of the public documents with ids 10-23.
 
 | id | Source | Usable as evidence? |
 |---|---|---|
+| 10-12 | MAFF "Fruit vegetables (tomato, eggplant, cucumber): heat damage and countermeasures by production area" | Yes (with page and quoted passage) |
+| 13-23 | Akita Prefecture Vegetable Cultivation Technical Guidelines (11 volumes: tomato parts 1 and 2, cucumber, root vegetables, beans, cabbage, cherry tomato, nabana, Chinese chive, melon, wild vegetables (butterbur); published on the MAFF website) | Yes (with page and quoted passage) |
 | 1 | fieldfresh (schedule table; origin of sowing/harvest months) | No (no usage permission, reprint policy unchecked; to be replaced with public sources) |
 | 2 | FAO Crop Information: Tomato | No (columns it covers are unidentified, license unchecked) |
 | 3, 4 | JMA (climate), e-Stat (harvest statistics) | No (statistics, `kind=statistics`; no retrieval date recorded; cannot back causes, remedies, storage or crop values; Government Standard Terms of Use, original text unchecked) |
