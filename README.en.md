@@ -211,6 +211,17 @@ Today's vegbook is a "field guide". 2.0 adds a layer on top of it: **"what can I
 
 > **Note (in development):** most trouble / cause / storage rows are **provisional rows extracted mechanically from existing text, with no source registered**. Do not rely on anything marked "出典未登録" (no source) until verified against the original. Rows checked against public sources (MAFF and prefectural documents) are being added gradually with a source and locator (`provisional=0`); as of December 2026 this covers 405 troubles of tomato, eggplant, cucumber, root vegetables, tubers, legumes, leafy vegetables, fruit vegetables, alliums, asparagus, mizuna, nira, garlic, myoga, molokhia, mitsuba, melon, watermelon and fuki (butterbur) and physiological disorders (nutrient deficiency cases by crop). The soil tables (pH, potting mix, NPK) exist but are empty. Never flip a provisional row to 0 to make it look sourced; read the source and enter a new row instead (the script that created the provisional rows is not in this repository). Blanket-listed sources (`usable_as_evidence=0` in `sources`) cannot back individual values. The release label (v2.0.0) will be decided once more sourced data has been entered.
 
+### Data depth by crop (as of December 2026)
+
+The counts are the number of symptom–cause links (`trouble_causes`) with a source and locator (`provisional=0`). **A higher count means a wider range of trouble questions can be answered**; it is not a ranking of correctness.
+
+- **◎ Well covered (30+)**: tomato 81, melon 66, watermelon 52, garlic 36, negi (Welsh onion) 36, cucumber 32, nira (garlic chives) 30
+- **○ Fairly covered (10–29)**: eggplant 23, strawberry 22, onion 22, green pepper 21, cabbage 21, fuki (butterbur) 21, spinach 18, daikon 18, asparagus 18, Chinese cabbage 18, myoga 13, mitsuba 12, cauliflower 11, molokhia 10, mizuna 10
+- **△ Thin (1–9)**: okra, bok choy, shungiku, broccoli, carrot, potato, taro, paprika, lettuce, edamame, cherry tomato, sweet potato, komatsuna, broad bean, snow pea, sweet corn, turnip, green bean, shishito pepper
+- **× No sourced rows**: the other 75 crops. Answers come from provisional (unsourced) rows only
+
+**Regional bias**: about 99% of the sourced rows (696 of 705) come from the Akita Prefecture vegetable cultivation guidelines (cold-region cropping types). In warmer regions, timing and temperature conditions may not match. For how to answer and fill gaps for thinly covered crops, see the section 「データが少ない作物のとき」 (Japanese) in `skills/vegbook-crop-agent/SKILL.md`.
+
 ---
 
 ## Disclaimer
