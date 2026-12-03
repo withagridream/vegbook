@@ -497,7 +497,7 @@ python3 export_csv.py [DB] [出力先] [--force]  # DB を CSV に書き出す�
 ```
 
 - NULL は `\N`、空文字列は空欄で書きます。行は主キー順です。
-- `chunks`（RAG用の文章）と全文検索索引は `build_db.py` が生成します（CSVはありません）。
+- `chunks`（`vegbook_ask` が全文検索で引く文章）と全文検索索引は `build_db.py` が生成します（CSVはありません）。
 - 出典は `sources` / `crop_field_sources` に登録します。出典のない「言い伝え」は入れません（`tradition` は記録した資料と地域が必須）。
 
 ### 出典の関門とビルドの検査

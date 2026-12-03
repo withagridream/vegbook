@@ -5,7 +5,7 @@
 
 - 正本は data/*.csv と schema.sql。vegbook.db は生成物。
 - 一時ファイルに作ってから置き換える（途中で失敗しても既存の vegbook.db は壊れない）。
-- chunks（RAG用の文章）と全文検索索引 chunks_fts は、ここで生成する。
+- chunks（vegbook_ask が全文検索で引く文章）と全文検索索引 chunks_fts は、ここで生成する。
 - 次の検査に違反があればビルドを止める：外部キー（foreign_key_check）／関門（provisional=0 の行は
   根拠に使える出典を持つ）／農薬の語には注意書き／data_issues と実データの整合。
 """

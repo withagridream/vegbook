@@ -45,7 +45,7 @@
 | `questions` | 答えるべき問い（検収の基準。`check_questions.py` で使う。qtype・expected_terms・expected_method・origin つき） | 258 |
 | `data_issues` | 疑いのある値（取り込み不良など）の台帳。行は自然キー（`row_key`）で指す | 348 |
 | `trouble_aliases` | 症状の言い換え表（実が割れる→裂果 など。症状検索で使う） | 65 |
-| `chunks` / `chunks_fts` | RAG用の文章と全文検索索引（FTS5 trigram）。`build_db.py` が生成 | 生成物 |
+| `chunks` / `chunks_fts` | `vegbook_ask` が全文検索で引く文章と、その全文検索索引（FTS5 trigram）。`build_db.py` が生成 | 生成物 |
 
 「仮抽出」は、既存の `failure_points`・`storage` などの文章から機械的に拾った行で、`provisional=1`・出典未登録の印が付く。
 推測では値を足していない。
@@ -130,7 +130,7 @@ troubles ── trouble_causes ── causes ── cause_conditions   （作物
 `qtype`：`why`=原因 / `how`=方法 / `what`=事実 / `reason`=方法の理由。`expected_terms`=原因の名前に含まれていてほしい語（`;`区切り・2文字以上）、
 `expected_method`=返ってほしい保存方法（`crop_storage.method`）、`origin`=問いの出どころ。期待語・期待方法が空の問いは検収で「判定不能」。
 
-### chunks（RAG用の文章。生成物）
+### chunks（`vegbook_ask` が全文検索で引く文章。生成物）
 
 `source_id`・`provisional`・`has_source`：根拠にできる行（行も親も provisional=0・根拠に使える出典あり）のときだけ `source_id` が入り `has_source=1`。
 

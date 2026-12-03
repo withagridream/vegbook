@@ -375,7 +375,7 @@ CREATE TABLE trouble_aliases (
     UNIQUE (alias, symptom)   -- 同じ言い回しが複数の正式名に当たってよい（例：とう立ち→抽だい・抽台）
 );
 
--- ── RAG用の文章（build_db.py が上記の表から生成する。CSVは持たない）──
+-- ── vegbook_ask が全文検索で引く文章（build_db.py が上記の表から生成する。CSVは持たない）──
 CREATE TABLE chunks (
     id             INTEGER PRIMARY KEY,
     source_id      INTEGER REFERENCES sources(id),
