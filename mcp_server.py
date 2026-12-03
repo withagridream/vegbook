@@ -623,7 +623,8 @@ def vegbook_diagnose() -> dict:
 
 # ── ⑪ 困りごと・質問検索 ────────────────────────────────────────────
 @mcp.tool()
-def vegbook_trouble(query: str, crop: str | None = None, lang: str = 'ja', phase: str | None = None) -> dict:
+def vegbook_trouble(query: str, crop: str | None = None, lang: str = 'ja', phase: str | None = None,
+                    crop_group: str | None = None) -> dict:
     """「◯◯に困ったら」：症状から、原因（複数）・条件・予防/対策・出典を返す。
 
     Args:
@@ -631,32 +632,36 @@ def vegbook_trouble(query: str, crop: str | None = None, lang: str = 'ja', phase
         crop:  作物名（省略可。日本語・英語・別名・表記ゆれ）
         lang:  出力言語（ja / en）
         phase: growing（栽培中）/ postharvest（収穫後）。省略時は両方
+        crop_group: 作物群名（果菜類・葉モノ野菜・根菜類・ハーブ・豆類・イモ類）。作物が決まらないとき、
+                    この群で先に絞ってから件数で切る（省略時は質問文の「葉物」「豆類」などの語から探す）
 
     出典のない項目は「出典未登録」と明示する。provisional=true は既存の文章から機械的に
     拾った仮の項目で、根拠として使う前に原典で確かめる必要がある。
     農薬を使う対策には必ず caution（登録のある作物にだけ使う等）が付く。
     """
     conn = _conn()
-    out = trouble(conn, query, crop, lang, phase)
+    out = trouble(conn, query, crop, lang, phase, crop_group=crop_group)
     conn.close()
     return out
 
 
 @mcp.tool()
-def vegbook_ask(query: str, crop: str | None = None, lang: str = 'ja') -> dict:
+def vegbook_ask(query: str, crop: str | None = None, lang: str = 'ja', crop_group: str | None = None) -> dict:
     """質問に関連する情報を、出典つきで返す（困りごと・保存方法・関連する文章を全文検索）。
 
     Args:
         query: 質問（例：「大根 干す」「トマト 冷蔵庫」「アブラムシ」「トマト 保存」）
         crop:  作物名（省略時は質問文から探す）
         lang:  出力言語（ja / en）。文章検索の対象言語
+        crop_group: 作物群名（果菜類・葉モノ野菜・根菜類・ハーブ・豆類・イモ類）。作物が決まらないとき、
+                    困りごとをこの群で先に絞る（省略時は質問文の「葉物」「豆類」などの語から探す）
 
     保存方法の語（冷蔵・常温・冷凍・干す・漬ける・追熟・土に埋める）が含まれると、
     その作物の保存方法（crop_storage）を方法ごとに返す。登録がなければ「未登録」と返す。
     出典のないものは「出典未登録」と明示する。
     """
     conn = _conn()
-    out = ask(conn, query, crop, lang)
+    out = ask(conn, query, crop, lang, crop_group=crop_group)
     conn.close()
     return out
 

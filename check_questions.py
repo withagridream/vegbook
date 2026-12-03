@@ -26,7 +26,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from vegbook_core import ask, trouble, _trigrams
+from vegbook_core import ask, normalize_variants, trouble, _trigrams
 
 HERE = Path(__file__).parent
 REL_SECTIONS = {'growing': ('failure_points', 'harvest_sign', 'watering', 'sunlight', 'trouble_growing'),
@@ -53,7 +53,9 @@ def _crop_ok(conn: sqlite3.Connection, tr: dict, asked_crop: str | None, group: 
 
 
 def _terms_hit(text: str, terms: list[str]) -> bool:
-    return any(t in text for t in terms)
+    """期待語が文に含まれるか。表記ゆれ（窒素とチッソ等）はそろえて比べる（データ本体は変えない）。"""
+    text = normalize_variants(text)
+    return any(normalize_variants(t) in text for t in terms)
 
 
 def _fail(code: str, msg: str) -> tuple[str, str]:
@@ -70,8 +72,8 @@ def judge(conn: sqlite3.Connection, q: sqlite3.Row) -> tuple[str, str]:
     """
     crop = q['crop']
     qt = q['qtype']
-    t = trouble(conn, q['question'], crop, 'ja', q['phase'])
-    a = ask(conn, q['question'], crop, 'ja')
+    t = trouble(conn, q['question'], crop, 'ja', q['phase'], crop_group=q['crop_group'])
+    a = ask(conn, q['question'], crop, 'ja', crop_group=q['crop_group'])
     if 'error' in t:
         return 'no_data', f'作物名を解決できない: {crop}'
     asked_crop = t['crop']               # 解決された作物名（問いの作物、または質問文から検出した作物）

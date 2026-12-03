@@ -44,6 +44,52 @@ def kana_variants(text: str) -> list[str]:
     return result
 
 
+# 表記ゆれ表：同じ語の書き方の違いだけ（漢字／カタカナ／ひらがな、送り仮名）。左の書き方を右にそろえる。
+# 別の語への置き換えは入れない（石灰とカルシウム、苦土とマグネシウム、カリとカリウム、根こぶと
+# ネコブ（病とセンチュウ）などは別の語・別の物なので対象外）。データ本体は書き換えず、照合のときだけ使う。
+_VARIANT_PAIRS: tuple[tuple[str, str], ...] = (
+    ('チッソ', '窒素'), ('ちっそ', '窒素'),
+    ('りん酸', 'リン酸'), ('燐酸', 'リン酸'),
+    ('トウ立', 'とう立'), ('薹立', 'とう立'),
+    ('抽台', '抽だい'), ('抽苔', '抽だい'),
+    ('ホウソ', 'ホウ素'),
+    ('蔓ぼけ', 'つるぼけ'),
+    ('芯どまり', '芯止まり'),
+)
+
+
+def normalize_variants(text: str) -> str:
+    """表記ゆれ（窒素とチッソ、とう立ちとトウ立ち等）を1つの書き方にそろえる。照合用。元の文は変えない。"""
+    import unicodedata
+    t = unicodedata.normalize('NFKC', text or '')
+    for old, new in _VARIANT_PAIRS:
+        t = t.replace(old, new)
+    return t
+
+
+# 質問文の「作物群の語」を作物群名（crop_categories.name）に直す表。作物群名そのもの（豆類など）はDBから拾う
+_GROUP_WORDS: dict[str, str] = {
+    '葉物': '葉モノ野菜', '葉もの': '葉モノ野菜', '葉菜': '葉モノ野菜', '葉野菜': '葉モノ野菜',
+    '果菜': '果菜類', '根菜': '根菜類', '芋類': 'イモ類', 'いも類': 'イモ類',
+}
+
+
+def detect_crop_group(conn: sqlite3.Connection, text: str) -> str | None:
+    """質問文に含まれる作物群の語（葉物・豆類・ハーブ・いも類など）から作物群名を返す。なければ None。
+
+    作物名（トマト等）が見つかる質問では使わない（呼び出し側で作物を優先する）。
+    """
+    import unicodedata
+    forms = [v for v in kana_variants(unicodedata.normalize('NFKC', text or ''))]
+    names = [r[0] for r in conn.execute('SELECT name FROM crop_categories')]
+    cands = {n: n for n in names}
+    cands.update({w: g for w, g in _GROUP_WORDS.items() if g in names})
+    for w in sorted(cands, key=len, reverse=True):
+        if any(w in f for f in forms):
+            return cands[w]
+    return None
+
+
 def resolve_crop(conn: sqlite3.Connection, name: str) -> dict:
     """作物名（正式名・英語名・別名・表記ゆれ。かな違いと大文字小文字は問わない）から作物を引く。
 
@@ -153,15 +199,14 @@ def _symptom_key(symptom: str) -> str:
 
 def trouble_alias_symptoms(conn: sqlite3.Connection, query: str) -> list[str]:
     """利用者の言い回し（実が割れる等）が含まれていれば、正式な症状名（裂果等）を返す。data/trouble_aliases.csv。"""
-    import unicodedata
-    q = unicodedata.normalize('NFKC', query)
+    q = normalize_variants(query)
     out: list[str] = []
     try:
         rows = conn.execute('SELECT alias, symptom FROM trouble_aliases ORDER BY length(alias) DESC, id').fetchall()
     except sqlite3.OperationalError:   # 古いDB（trouble_aliases がない）でも動く
         return out
     for r in rows:
-        if unicodedata.normalize('NFKC', r['alias']) in q and r['symptom'] not in out:
+        if normalize_variants(r['alias']) in q and r['symptom'] not in out:
             out.append(r['symptom'])
     return out
 
@@ -333,31 +378,43 @@ def _cause_detail(conn: sqlite3.Connection, trouble_id: int, row: sqlite3.Row, c
 
 
 def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = None,
-                    phase: str | None = None, limit: int = 5) -> list[dict]:
-    """症状の語句が質問文に含まれる（または大きく重なる）困りごとを返す。症状→原因→条件→対策→出典。"""
-    import unicodedata
-    q = unicodedata.normalize('NFKC', query)
+                    phase: str | None = None, limit: int = 5, crop_group: str | None = None) -> list[dict]:
+    """症状の語句が質問文に含まれる（または大きく重なる）困りごとを返す。症状→原因→条件→対策→出典。
+
+    作物が決まっていなければ、作物群（crop_group。作物群名、省略時は質問文の「葉物」「豆類」などから探す）で
+    先に絞る（作物を問わない症状は残す）。件数（limit）で切るのは絞ったあと。表記ゆれは照合のときだけそろえる。
+    """
+    q = normalize_variants(query)
     qf = [v for v in kana_variants(q)]
-    alias_forms = trouble_alias_symptoms(conn, query)   # 言い換え→正式な症状名（実が割れる→裂果 など）
+    alias_forms = [normalize_variants(a) for a in trouble_alias_symptoms(conn, query)]   # 言い換え→正式な症状名
     qtri = _trigrams(q)
     sql = 'SELECT t.*, c.name AS crop_name FROM troubles t LEFT JOIN crops c ON c.id = t.crop_id WHERE 1=1'
     params: list = []
     if crop_id is not None:
         sql += ' AND (t.crop_id = ? OR t.crop_id IS NULL)'
         params.append(crop_id)
+    else:
+        group = crop_group or detect_crop_group(conn, query)
+        if group:
+            sql += (' AND (t.crop_id IS NULL OR c.category_id = (SELECT id FROM crop_categories WHERE name = ?))')
+            params.append(group)
     if phase:
         sql += ' AND t.phase = ?'
         params.append(phase)
     scored: list[tuple[int, int, sqlite3.Row]] = []
     for t in conn.execute(sql, params):
-        key = _symptom_key(unicodedata.normalize('NFKC', t['symptom']))
+        key = _symptom_key(normalize_variants(t['symptom']))
         score = 0
         if len(key) >= 2 and any(key in f for f in qf):
             score = 10 + len(key)
         elif len(q) >= 2 and any(f in key for f in qf):
             score = 5 + len(q)
         elif any(len(a) >= 2 and (a in key or (len(key) >= 2 and key in a)) for a in alias_forms):
-            score = 8 + len(key)     # 言い換え表で当たったもの（直接一致よりは低い）
+            # 言い換え表で当たったもの（直接一致よりは低い）。症状名が長いほど高くなると、「食害」ぴったりの行が
+            # 「食害が最大のリスク」などより下がって件数で切られるので、当たった言い換え先の長さで点をつけ、
+            # 症状名がぴったり同じものだけ1点上げる
+            hit = [a for a in alias_forms if len(a) >= 2 and (a in key or (len(key) >= 2 and key in a))]
+            score = 8 + max(len(a) for a in hit) + (1 if key in hit else 0)
         else:
             shared = len(qtri & _trigrams(key))
             if shared >= 2:
@@ -366,7 +423,8 @@ def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = 
             if crop_id is not None and t['crop_id'] == crop_id:
                 score += 3
             scored.append((score, t['id'], t))
-    scored.sort(key=lambda x: (-x[0], x[1]))
+    # 同点なら出典つき（provisional=0）を先に並べる（仮の行に押し出されないように）。それも同じなら登録順
+    scored.sort(key=lambda x: (-x[0], bool(x[2]['provisional']), x[1]))
     out = []
     issues = load_row_issues(conn, 'crops')
     for _, _, t in scored[:limit]:
@@ -511,8 +569,12 @@ def method_hints(text: str) -> list[str]:
     return found
 
 
-def ask(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str = 'ja', limit: int = 8) -> dict:
-    """質問に関連する情報を、出典つきで返す（構造化された困りごと・保存方法・関連する文章）。"""
+def ask(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str = 'ja', limit: int = 8,
+        crop_group: str | None = None) -> dict:
+    """質問に関連する情報を、出典つきで返す（構造化された困りごと・保存方法・関連する文章）。
+
+    crop_group：作物群名（葉モノ野菜・豆類など）。作物が決まらないとき、困りごとをこの群で先に絞る。
+    """
     crop_row = None
     note: list[str] = []
     if crop:
@@ -532,7 +594,7 @@ def ask(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str
         result['storage'] = rows
         if hints and not rows:
             note.append(f'{crop_row["name"]}の「{"・".join(STORAGE_METHODS[h] for h in hints)}」の保存方法は未登録です。')
-    result['troubles'] = search_troubles(conn, query, crop_id)
+    result['troubles'] = search_troubles(conn, query, crop_id, crop_group=crop_group)
     rest = query
     if crop_row is not None:
         for a in [r['alias'] for r in conn.execute('SELECT alias FROM crop_aliases WHERE crop_id=?', (crop_id,))]:
@@ -552,8 +614,12 @@ def ask(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str
 
 
 def trouble(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str = 'ja',
-            phase: str | None = None) -> dict:
-    """vegbook_trouble の中身。症状→原因（複数）→条件→対策→出典を返す。"""
+            phase: str | None = None, crop_group: str | None = None) -> dict:
+    """vegbook_trouble の中身。症状→原因（複数）→条件→対策→出典を返す。
+
+    crop_group：作物群名（葉モノ野菜・豆類など）。作物が決まらないとき、困りごとをこの群で先に絞ってから件数で切る。
+    省略時は質問文の「葉物」「豆類」などの語から探す。
+    """
     crop_row = None
     if crop:
         res = resolve_crop(conn, crop)
@@ -563,7 +629,7 @@ def trouble(conn: sqlite3.Connection, query: str, crop: str | None = None, lang:
     else:
         crop_row = detect_crop(conn, query)
     crop_id = crop_row['id'] if crop_row else None
-    troubles = search_troubles(conn, query, crop_id, phase)
+    troubles = search_troubles(conn, query, crop_id, phase, crop_group=crop_group)
     out: dict = {'query': query, 'crop': crop_row['name'] if crop_row else None, 'troubles': troubles}
     if not troubles:
         out['related_passages'] = search_chunks(
