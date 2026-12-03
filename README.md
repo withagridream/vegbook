@@ -27,6 +27,7 @@
 → `vegbook.db` は SQLite3 ファイルです。Python・Node.js・任意の言語から直接クエリを投げられます。
 
 MCPと音声入力、TTS（テキスト読み上げ）を組み合わせることにより、お使いのAIが作物栽培AIエージェントになります。
+そのためのスキル（答え方の決まり）を [skills/vegbook-crop-agent/SKILL.md](skills/vegbook-crop-agent/SKILL.md) に用意しています。Claude Code なら `~/.claude/skills/vegbook-crop-agent/` に置いて使えます。
 
 ---
 

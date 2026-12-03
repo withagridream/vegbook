@@ -25,6 +25,7 @@ An agricultural and home gardening crop database system. Use it as a **Claude Co
 → `vegbook.db` is a standard SQLite3 file. Query it directly from Python, Node.js, or any language you prefer.
 
 Combine MCP with voice input and TTS (text-to-speech), and your AI becomes a crop-growing AI agent.
+A skill that defines how the agent answers is provided at [skills/vegbook-crop-agent/SKILL.md](skills/vegbook-crop-agent/SKILL.md) (written in Japanese). For Claude Code, place it in `~/.claude/skills/vegbook-crop-agent/`.
 
 ---
 
