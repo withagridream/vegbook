@@ -344,7 +344,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 347,活着や初期生育が劣る,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
 348,乾燥や冬期間の被害を受けやすい,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
 349,根の伸びが悪い,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
-350,分げつ力が弱まり,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
+350,分げつ力が弱まる,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
 351,生育が遅れる,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
 352,茎が細くなる,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
 353,葉先が黄化する,\N,growing,53,\N,ja,0,公的資料から出典つきで入力
@@ -362,7 +362,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 365,生育障害,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 366,球割れ,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 367,越冬率の低下,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
-368,萌芽や生育が悪くなり,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+368,萌芽や生育が悪くなる,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 369,積雪による葉の損傷が大きく,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 370,乾腐病,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
 371,葉枯病,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
@@ -396,3 +396,13 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 399,腐敗しやすくなる,\N,growing,115,\N,ja,0,公的資料から出典つきで入力
 400,ガラス葉,\N,growing,115,\N,ja,0,公的資料から出典つきで入力
 401,株が矮化、縮葉する,\N,growing,115,\N,ja,0,公的資料から出典つきで入力
+402,裂球,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+403,裂皮,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+404,凍害,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+405,球の充実が充分でない,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+406,貯蔵中の減量も大きく,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+407,腐敗も多い,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+408,初期生育が劣り,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+409,風害や乾燥に弱くなる,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+410,球皮が破れ,\N,growing,27,\N,ja,0,公的資料から出典つきで入力
+411,病気を招く,\N,growing,62,\N,ja,0,公的資料から出典つきで入力

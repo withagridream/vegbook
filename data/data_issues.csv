@@ -463,3 +463,8 @@ id,table_name,row_key,column_name,issue,action
 462,trouble_causes,id=251,locator,原文表記は「晩生種はど」（p.162）。「晩生種ほど」の誤植と判断,note
 463,trouble_causes,id=382,locator,原文表記は「ホウソ」（p.154）。「ホウ素」の誤植と判断,note
 464,causes,id=271,name,原因名は原文表記「ホウソ」のまま。「ホウ素」の誤植と判断,note
+465,trouble_causes,id=540,locator,原文表記は「倒伏するする」（p.272）。「倒伏する」の重複と判断,note
+466,troubles,id=369,symptom,原文に終止形がない（「積雪による葉の損傷が大きく病害の原因となる」）ため、連用形のまま,note
+467,troubles,id=408,symptom,原文に終止形がない（「遅れると初期生育が劣り、風害や乾燥に弱くなる」）ため、連用形のまま,note
+468,troubles,id=410,symptom,原文に終止形がない（「連続して行うと球皮が破れ、商品価値を低下させる」）ため、連用形のまま,note
+469,troubles,id=406,symptom,原文に終止形がない（「貯蔵中の減量も大きく腐敗も多い」）ため、連用形のまま,note
