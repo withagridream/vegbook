@@ -72,8 +72,9 @@ def judge(conn: sqlite3.Connection, q: sqlite3.Row) -> tuple[str, str]:
     """
     crop = q['crop']
     qt = q['qtype']
-    t = trouble(conn, q['question'], crop, 'ja', q['phase'], crop_group=q['crop_group'])
-    a = ask(conn, q['question'], crop, 'ja', crop_group=q['crop_group'])
+    # 作物群は検索に渡さない（実利用と同じく質問文からの検出だけで効かせる。採点の _crop_ok だけが問いの列を使う）
+    t = trouble(conn, q['question'], crop, 'ja', q['phase'])
+    a = ask(conn, q['question'], crop, 'ja')
     if 'error' in t:
         return 'no_data', f'作物名を解決できない: {crop}'
     asked_crop = t['crop']               # 解決された作物名（問いの作物、または質問文から検出した作物）

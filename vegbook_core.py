@@ -1,5 +1,6 @@
 """vegbook 共通部品（標準ライブラリのみ）。MCPサーバー（mcp_server.py）とCLI（vegbook.py）、
 build_db.py が共有する。作物の名前解決は resolve_crop() の1か所に集約している。"""
+import re
 import sqlite3
 
 # 保存方法の固定値と表示名
@@ -57,13 +58,43 @@ _VARIANT_PAIRS: tuple[tuple[str, str], ...] = (
     ('芯どまり', '芯止まり'),
 )
 
+# 語の一部だけを置き換えないための前後の条件（正規表現の後読み・先読み）。
+# カタカナ語は前後にカタカナが続くなら別の語（例：ホウソウ＝包装）。ひらがな語は直後がひらがなでも
+# 助詞（が・を・は…）なら置き換える（例：ちっそが多い）が、それ以外は別の語（例：ちっそく＝窒息）。
+_KATA = 'ァ-ヴー'
+_PARTICLES = 'がをはにでのともやへ'
+_VARIANT_GUARDS: dict[str, tuple[str, str]] = {
+    'チッソ': (f'(?<![{_KATA}])', f'(?![{_KATA}])'),
+    'ホウソ': (f'(?<![{_KATA}])', f'(?![{_KATA}])'),
+    'トウ立': (f'(?<![{_KATA}])', ''),
+    'ちっそ': ('', f'(?![ぁ-ん])|(?=[{_PARTICLES}])'),
+}
+
+
+def _build_variant_regex() -> list[tuple[re.Pattern, str]]:
+    out = []
+    for old, new in _VARIANT_PAIRS:
+        before, after = _VARIANT_GUARDS.get(old, ('', ''))
+        if '|' in after:   # 「(?![ぁ-ん])|(?=助詞)」は全体を1つの先読みにまとめる
+            a1, a2 = after.split('|')
+            after = f'(?:{a1}|{a2})'
+        out.append((re.compile(before + re.escape(old) + after), new))
+    return out
+
+
+_VARIANT_RES = _build_variant_regex()
+
 
 def normalize_variants(text: str) -> str:
-    """表記ゆれ（窒素とチッソ、とう立ちとトウ立ち等）を1つの書き方にそろえる。照合用。元の文は変えない。"""
+    """表記ゆれ（窒素とチッソ、とう立ちとトウ立ち等）を1つの書き方にそろえる。照合用。元の文は変えない。
+
+    語の一部だけは置き換えない（ホウソウ・ちっそく等）。複合語（チッソ過多・硝酸態チッソ）や、
+    トウ立ち・芯どまり果のような活用・続きは置き換える。
+    """
     import unicodedata
     t = unicodedata.normalize('NFKC', text or '')
-    for old, new in _VARIANT_PAIRS:
-        t = t.replace(old, new)
+    for rx, new in _VARIANT_RES:
+        t = rx.sub(new, t)
     return t
 
 
@@ -72,6 +103,31 @@ _GROUP_WORDS: dict[str, str] = {
     '葉物': '葉モノ野菜', '葉もの': '葉モノ野菜', '葉菜': '葉モノ野菜', '葉野菜': '葉モノ野菜',
     '果菜': '果菜類', '根菜': '根菜類', '芋類': 'イモ類', 'いも類': 'イモ類',
 }
+
+
+def resolve_crop_group(conn: sqlite3.Connection, name: str | None) -> str | None:
+    """作物群の引数（正式な群名、または葉物・果菜・根菜・芋類などの別名）を正式な群名にそろえる。
+
+    どれにも当たらなければ None（呼び出し側が「作物群名が不明」の注意を返す）。
+    """
+    import unicodedata
+    n = unicodedata.normalize('NFKC', name or '').strip()
+    if not n:
+        return None
+    names = [r[0] for r in conn.execute('SELECT name FROM crop_categories')]
+    if n in names:
+        return n
+    g = _GROUP_WORDS.get(n)
+    return g if g in names else None
+
+
+def crop_group_warning(conn: sqlite3.Connection, crop_group: str | None) -> str | None:
+    """作物群の引数が群名にも別名にも当たらないとき、注意の文を返す（当たる・未指定なら None）。"""
+    if not (crop_group or '').strip() or resolve_crop_group(conn, crop_group):
+        return None
+    names = '・'.join(r[0] for r in conn.execute('SELECT name FROM crop_categories ORDER BY id'))
+    return (f'作物群名「{crop_group}」が不明です（使える群名: {names}。別名: '
+            f'{"・".join(_GROUP_WORDS)}）。作物群の絞り込みは使わず、質問文から探しました。')
 
 
 def detect_crop_group(conn: sqlite3.Connection, text: str) -> str | None:
@@ -394,7 +450,7 @@ def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = 
         sql += ' AND (t.crop_id = ? OR t.crop_id IS NULL)'
         params.append(crop_id)
     else:
-        group = crop_group or detect_crop_group(conn, query)
+        group = resolve_crop_group(conn, crop_group) or detect_crop_group(conn, query)
         if group:
             sql += (' AND (t.crop_id IS NULL OR c.category_id = (SELECT id FROM crop_categories WHERE name = ?))')
             params.append(group)
@@ -573,7 +629,7 @@ def ask(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str
         crop_group: str | None = None) -> dict:
     """質問に関連する情報を、出典つきで返す（構造化された困りごと・保存方法・関連する文章）。
 
-    crop_group：作物群名（葉モノ野菜・豆類など）。作物が決まらないとき、困りごとをこの群で先に絞る。
+    crop_group：作物群名（葉モノ野菜・豆類など）か別名（葉物・果菜・根菜・芋類など）。作物が決まらないとき、困りごとをこの群で先に絞る。
     """
     crop_row = None
     note: list[str] = []
@@ -595,6 +651,9 @@ def ask(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str
         if hints and not rows:
             note.append(f'{crop_row["name"]}の「{"・".join(STORAGE_METHODS[h] for h in hints)}」の保存方法は未登録です。')
     result['troubles'] = search_troubles(conn, query, crop_id, crop_group=crop_group)
+    warn = crop_group_warning(conn, crop_group)
+    if warn:
+        note.append(warn)
     rest = query
     if crop_row is not None:
         for a in [r['alias'] for r in conn.execute('SELECT alias FROM crop_aliases WHERE crop_id=?', (crop_id,))]:
@@ -617,7 +676,8 @@ def trouble(conn: sqlite3.Connection, query: str, crop: str | None = None, lang:
             phase: str | None = None, crop_group: str | None = None) -> dict:
     """vegbook_trouble の中身。症状→原因（複数）→条件→対策→出典を返す。
 
-    crop_group：作物群名（葉モノ野菜・豆類など）。作物が決まらないとき、困りごとをこの群で先に絞ってから件数で切る。
+    crop_group：作物群名（葉モノ野菜・豆類など）か別名（葉物・果菜・根菜・芋類など）。作物が決まらないとき、困りごとをこの群で先に絞ってから件数で切る。
+    群名にも別名にも当たらないときは、絞り込みを使わず note に「作物群名が不明」の注意を返す。
     省略時は質問文の「葉物」「豆類」などの語から探す。
     """
     crop_row = None
@@ -631,6 +691,7 @@ def trouble(conn: sqlite3.Connection, query: str, crop: str | None = None, lang:
     crop_id = crop_row['id'] if crop_row else None
     troubles = search_troubles(conn, query, crop_id, phase, crop_group=crop_group)
     out: dict = {'query': query, 'crop': crop_row['name'] if crop_row else None, 'troubles': troubles}
+    warn = crop_group_warning(conn, crop_group)
     if not troubles:
         out['related_passages'] = search_chunks(
             conn, query, crop_id, lang, 3, ('failure_points', 'harvest_sign', 'trouble_growing', 'trouble_postharvest'))
@@ -638,4 +699,6 @@ def trouble(conn: sqlite3.Connection, query: str, crop: str | None = None, lang:
                        '関連しそうな既存の記述を related_passages に示します。')
     elif any(c['evidence_count'] == 0 for t in troubles for c in t['causes']):
         out['note'] = '根拠にできる出典がない原因（「出典未登録」または仮の行）は、確認できていません。記事や判断の根拠にする前に原典で確かめてください。'
+    if warn:
+        out['note'] = f"{out['note']} {warn}" if out.get('note') else warn
     return out
