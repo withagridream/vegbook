@@ -127,7 +127,7 @@ troubles ── trouble_causes ── causes ── cause_conditions   （作物
 
 ### plain_texts（話し言葉の言い換え）
 
-出典の原文を、やさしい言葉に置き直した文。**原文の言い換えであって根拠ではない**（根拠は対象の行の出典と `locator`）。検索（`search_troubles`・chunks）には使わず、表示だけに使う。
+出典の原文を、やさしい言葉に置き直した文。**原文の言い換えであって根拠ではない**（根拠は対象の行の出典と `locator`）。chunks・chunks_fts（全文検索）には入れない。表示と、症状検索（`search_troubles`）の入口にだけ使う（reviewed=1 のみ・順位は直接一致・言い換え表より低い・`PLAIN_SEARCH` で切れる）。
 
 | カラム | 説明 |
 |---|---|
@@ -137,7 +137,7 @@ troubles ── trouble_causes ── causes ── cause_conditions   （作物
 | `reviewed` | 原文との照合が済んだら1 |
 | `note` | 任意（原文が例示・限定付きなどの注意） |
 
-`(target_table, target_id, lang)` は1行だけ。`vegbook_trouble` / `vegbook_ask` の原因の項目に `plain`（文・`reviewed`・`source_id`・`locator`）と `plain_note` として出る。
+`(target_table, target_id, lang)` は1行だけ。`vegbook_trouble` / `vegbook_ask` の原因の項目に `plain`（文・`reviewed`・`source_id`・`locator`）と `plain_note` として出る。症状検索で話し言葉の文が当たった困りごとには `matched_by: plain` と `matched_plain`（当たった文）が付く。
 
 ### questions（検収の問い）
 

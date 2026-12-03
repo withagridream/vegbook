@@ -443,7 +443,7 @@ def _cause_detail(conn: sqlite3.Connection, trouble_id: int, row: sqlite3.Row, c
         'provisional': bool(row['provisional']) or bool(row['tc_provisional']),
         'conditions': conds, 'remedies': rems,
     }
-    # 話し言葉の言い換え（plain_texts。表示専用・根拠ではない）。ある場合だけ返す。検索には使わない
+    # 話し言葉の言い換え（plain_texts。根拠ではない）。ある場合だけ返す。症状検索の入口にも使う（search_troubles。chunks には入れない）
     plain = _plain_texts(conn, trouble_id, cid)
     if plain:
         out['plain'] = plain
@@ -451,6 +451,95 @@ def _cause_detail(conn: sqlite3.Connection, trouble_id: int, row: sqlite3.Row, c
     # 出典に書かれた言い方（「考えられている」「といわれている」など）。ある場合だけ返す
     if 'likelihood_note' in row.keys() and row['likelihood_note']:
         out['likelihood_note'] = row['likelihood_note']
+    return out
+
+
+# 話し言葉の文（plain_texts）を症状検索の入口に使うか。False にすると入口が切れ、従来の3つの当て方だけになる
+PLAIN_SEARCH: bool = True
+# 話し言葉で当たった行の点数。既存の3つの当て方（直接一致10〜・言い換え表8〜・トライグラム2〜）より低い
+PLAIN_SCORE = 1
+# 問いから外す語（内容を持たない語）。外した位置は区切りにする
+_PLAIN_STOPWORDS = ('どうして', 'なぜ', '原因', '理由', '対策', '方法', '症状', '問題', 'について', 'とは', 'でしょうか', 'ですか',
+                    'ですが', 'です', 'ます', '教えて', '知りたい', 'ください', 'どう', 'なに', '何', '時', 'とき', '場合')
+# 語の終わりから外す活用語尾（長いものから）。外したあとに1文字以上残るときだけ外す
+_PLAIN_TAILS = ('くなってしまう', 'くなってきた', 'くなった', 'くなる', 'くなり', 'になる', 'になった', 'ない', 'なる', 'った', 'る', 'い', 'く', 'た')
+# 「〜ない」で問われたときに、文の中の語の直後に期待する悪い方向の印
+_PLAIN_BAD_MARKS = ('ず', 'ない', '悪', '遅', '少な', '落ち', '不良', '低下', '止ま', '停滞')
+_PLAIN_SPLIT_RE = re.compile(r'(?<=[一-龥ァ-ヴー])[がをはにでのともやへ]|[、。,.!?！？\s]+')
+
+
+def _plain_terms(conn: sqlite3.Connection, query: str) -> list[tuple[str, bool]]:
+    """問いから、作物名と中身のない語を除いた内容語を [(語, 「ない」で問われたか), ...] の順で返す（照合用）。
+
+    例：「フキの葉が枯れる原因は」→ [('葉', False), ('枯れ', False)]、「フキの芽が出ない」→ [('芽', False), ('出', True)]。
+    """
+    import unicodedata
+    t = unicodedata.normalize('NFKC', query)
+    # 作物名（別名を含む）を長いものから区切りに置き換える
+    try:
+        aliases = sorted({r['alias'] for r in conn.execute('SELECT alias FROM crop_aliases') if len(r['alias']) >= 2},
+                         key=len, reverse=True)
+    except sqlite3.OperationalError:
+        aliases = []
+    for a in aliases:
+        t = t.replace(a, '、')
+    for w in sorted(_PLAIN_STOPWORDS, key=len, reverse=True):
+        t = t.replace(w, '、')
+    terms: list[tuple[str, bool]] = []
+    for tok in _PLAIN_SPLIT_RE.split(t):
+        tok = tok.strip('がをはにでのともやへ')
+        if not tok:
+            continue
+        neg = False
+        for tail in _PLAIN_TAILS:
+            if tok.endswith(tail) and len(tok) > len(tail):
+                neg = tail == 'ない'
+                tok = tok[: -len(tail)]
+                break
+        terms.append((tok, neg))
+    return terms
+
+
+def _plain_hit(text: str, terms: list[tuple[str, bool]]) -> bool:
+    """話し言葉の文（句点で区切った1文ごと）に、内容語が問いと同じ順にすべて含まれるか。
+
+    誤当たりを減らすため：(1) すべての語が必要（1語でも欠ければ外れ）、(2) 語の順が問いと同じ（「枯れ葉」は「葉が枯れる」に当たらない）、
+    (3) 内容語が1つだけなら3文字以上、2つ以上なら合計2文字以上、(4) 「出ない」のような否定の問いは、語の直後（6文字以内）に
+    「ず・ない・悪・遅」などの悪い方向の印がある文だけ当てる（「芽が出るのは早まる」は外す）。
+    """
+    if not terms or (len(terms) == 1 and len(terms[0][0]) < 3) or sum(len(w) for w, _ in terms) < 2:
+        return False
+    import unicodedata
+    for sent in unicodedata.normalize('NFKC', text).split('。'):
+        pos = 0
+        ok = True
+        for w, neg in terms:
+            i = sent.find(w, pos)
+            if i < 0:
+                ok = False
+                break
+            end = i + len(w)
+            if neg and not any(m in sent[end:end + 6] for m in _PLAIN_BAD_MARKS):
+                ok = False
+                break
+            pos = end
+        if ok:
+            return True
+    return False
+
+
+def _plain_by_trouble(conn: sqlite3.Connection) -> dict[int, list[dict]]:
+    """照合済み（reviewed=1）の話し言葉の文を、困りごと（trouble_id）ごとにまとめる。古いDB（plain_texts がない）でも動く。"""
+    try:
+        rows = conn.execute(
+            "SELECT tc.trouble_id, c.name AS cause, p.text, tc.locator FROM plain_texts p JOIN trouble_causes tc "
+            "ON p.target_table = 'trouble_causes' AND p.target_id = tc.id JOIN causes c ON c.id = tc.cause_id "
+            "WHERE p.reviewed = 1 AND p.lang = 'ja' ORDER BY tc.id").fetchall()
+    except sqlite3.OperationalError:
+        return {}
+    out: dict[int, list[dict]] = {}
+    for r in rows:
+        out.setdefault(r['trouble_id'], []).append({'cause': r['cause'], 'text': r['text'], 'locator': r['locator']})
     return out
 
 
@@ -478,25 +567,41 @@ def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = 
     if phase:
         sql += ' AND t.phase = ?'
         params.append(phase)
+    plain_terms = _plain_terms(conn, query) if PLAIN_SEARCH else []
+    plain_map = _plain_by_trouble(conn) if plain_terms else {}
     scored: list[tuple[int, int, sqlite3.Row]] = []
+    matched: dict[int, tuple[str, list[dict]]] = {}   # trouble_id -> (当たり方, 当たった話し言葉の文)
     for t in conn.execute(sql, params):
         key = _symptom_key(normalize_variants(t['symptom']))
         score = 0
+        how = ''
         if len(key) >= 2 and any(key in f for f in qf):
             score = 10 + len(key)
+            how = 'symptom'
         elif len(q) >= 2 and any(f in key for f in qf):
             score = 5 + len(q)
+            how = 'symptom'
         elif any(len(a) >= 2 and (a in key or (len(key) >= 2 and key in a)) for a in alias_forms):
             # 言い換え表で当たったもの（直接一致よりは低い）。症状名が長いほど高くなると、「食害」ぴったりの行が
             # 「食害が最大のリスク」などより下がって件数で切られるので、当たった言い換え先の長さで点をつけ、
             # 症状名がぴったり同じものだけ1点上げる
             hit = [a for a in alias_forms if len(a) >= 2 and (a in key or (len(key) >= 2 and key in a))]
             score = 8 + max(len(a) for a in hit) + (1 if key in hit else 0)
+            how = 'alias'
         else:
             shared = len(qtri & _trigrams(key))
             if shared >= 2:
                 score = shared
+                how = 'trigram'
+        if not score and plain_map:
+            # 話し言葉の入口：どの当て方にも当たらなかった行だけ、話し言葉の文で当てる（点数は最も低い）
+            hits = [p for p in plain_map.get(t['id'], []) if _plain_hit(p['text'], plain_terms)]
+            if hits:
+                matched[t['id']] = ('plain', hits)
+                scored.append((PLAIN_SCORE, t['id'], t))
+                continue
         if score:
+            matched[t['id']] = (how, [])
             if crop_id is not None and t['crop_id'] == crop_id:
                 score += 3
             scored.append((score, t['id'], t))
@@ -505,6 +610,7 @@ def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = 
     out = []
     issues = load_row_issues(conn, 'crops')
     for _, _, t in scored[:limit]:
+        how, plain_hits = matched.get(t['id'], ('', []))
         causes = conn.execute(
             '''SELECT c.*, tc.cause_id, MIN(tc.provisional) AS tc_provisional, MIN(tc.crop_id) AS crop_id,
                       group_concat(DISTINCT tc.likelihood_note) AS likelihood_note
@@ -518,7 +624,10 @@ def search_troubles(conn: sqlite3.Connection, query: str, crop_id: int | None = 
             'causes': [_cause_detail(conn, t['id'], c, crop_id if crop_id is not None else t['crop_id'],
                                      bool(t['provisional'])) for c in causes],
             'warning': warning,
+            'matched_by': how,   # 'symptom'（症状名の直接一致）/ 'alias'（言い換え表）/ 'trigram'（3文字の重なり）/ 'plain'（話し言葉の文）
         }
+        if plain_hits:
+            item['matched_plain'] = plain_hits   # 当たった話し言葉の文（原因名・文・出典の引用箇所）。根拠は locator の原文
         for c in item['causes']:
             c['warning'] = warning
             if warning:
@@ -720,6 +829,9 @@ def trouble(conn: sqlite3.Connection, query: str, crop: str | None = None, lang:
                        '関連しそうな既存の記述を related_passages に示します。')
     elif any(c['evidence_count'] == 0 for t in troubles for c in t['causes']):
         out['note'] = '根拠にできる出典がない原因（「出典未登録」または仮の行）は、確認できていません。記事や判断の根拠にする前に原典で確かめてください。'
+    if any(t.get('matched_by') == 'plain' for t in troubles):
+        pn = '話し言葉の言い換えで当たった行があります。根拠は各原因の出典と引用箇所です。'
+        out['note'] = f"{out['note']} {pn}" if out.get('note') else pn
     if warn:
         out['note'] = f"{out['note']} {warn}" if out.get('note') else warn
     return out

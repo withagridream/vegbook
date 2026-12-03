@@ -42,7 +42,7 @@ CAUTION_PHRASES: tuple[str, ...] = ('ラベルの適用作物', 'registered crop
 # 関門：provisional=0（正式な行）に使う出典は、根拠に使える出典（sources.usable_as_evidence=1）に限り、
 # 引用箇所（locator）が必須。統計データの出典（kind='statistics'）はこれらの表の根拠に使えない。親の行が仮なら子も仮
 GATED_TABLES: tuple[str, ...] = ('crop_storage', 'trouble_causes', 'cause_conditions', 'remedies')
-# plain_texts（話し言葉の言い換え）が指せる表。表示だけに使い、chunks（検索）には入れない
+# plain_texts（話し言葉の言い換え）が指せる表。chunks・chunks_fts（全文検索）には入れない。表示と、症状検索（search_troubles）の入口でだけ使う
 PLAIN_TARGETS: tuple[str, ...] = ('trouble_causes',)
 
 
