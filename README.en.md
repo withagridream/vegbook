@@ -206,7 +206,7 @@ Full schema → [schema.md](schema.md)
 
 ## vegbook 2.0
 
-vegbook 2.0 adds a layer on top of the "field guide": **"what can I use it for when I'm in trouble?"** (the guide data is kept as the foundation).
+The original vegbook (version 1.0) worked as a crop field guide (varieties, growing guides, companion plants, glossary, etc.). vegbook 2.0 adds **information you can look up when something goes wrong** (symptom → cause → prevention / remedy → source) on top of it. The field guide data is kept as is.
 
 The previous state (with the full development commit history) is forked to a separate branch, [`2.0_in_develop`](https://github.com/withagridream/vegbook/tree/2.0_in_develop).
 
