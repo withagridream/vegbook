@@ -47,7 +47,7 @@
 | `trouble_aliases` | 症状の言い換え表（実が割れる→裂果 など。症状検索で使う） | 65 |
 | `chunks` / `chunks_fts` | `vegbook_ask` が全文検索で引く文章と、その全文検索索引（FTS5 trigram）。`build_db.py` が生成 | 生成物 |
 
-「仮抽出」は、既存の `failure_points`・`storage` などの文章から機械的に拾った行で、`provisional=1`・出典未登録の印が付く。
+「仮抽出」は、既存の `failure_points`・`storage` などの文章から機械的に拾った行で、`provisional=1`・出典未登録の印が付く（困りごとの原因・対策は「困りごとの出典未登録」と表示する）。
 推測では値を足していない。
 
 ### sources（出典）
