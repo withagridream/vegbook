@@ -213,23 +213,26 @@ def format_days(dmin: int | None, dmax: int | None) -> str:
 
 # ── 出典・検索（vegbook_trouble / vegbook_ask の中身。標準ライブラリのみ）─────────
 UNSOURCED = '出典未登録'
+# 困りごと（原因・対策）の出典がないときの表示。元の作物データは一括記載の出典（sources id 5〜9）で作ったが、
+# 困りごとの行がどの資料のどこから来たかは記録がない。データ全体に出典がないと読まれないよう、困りごとの出典だと明示する
+TROUBLE_UNSOURCED = '困りごとの出典未登録'
 
 # 症状の言い回しをそろえるために末尾から外す語（照合用。DBの文章は変えない）
 _SYMPTOM_TAILS = ('が発生しやすい', 'が多発する', 'になりやすい', 'しやすい', 'が出やすい', 'が出る', 'する', 'なる', 'になる')
 
 
-def source_info(conn: sqlite3.Connection, source_id: int | None) -> dict | str:
-    """出典IDから出典情報を返す。IDがなければ「出典未登録」。
+def source_info(conn: sqlite3.Connection, source_id: int | None, unsourced: str = UNSOURCED) -> dict | str:
+    """出典IDから出典情報を返す。IDがなければ unsourced（既定は「出典未登録」。困りごとは TROUBLE_UNSOURCED）。
 
     usable_as_evidence=False の出典（一括記載など、個別の値の根拠に使えないもの）は、
     出典の台帳には載っているが「根拠に使えない」ことを示す。
     """
     if source_id is None:
-        return UNSOURCED
+        return unsourced
     r = conn.execute('SELECT id, title, publisher, url, license, usable_as_evidence FROM sources WHERE id = ?',
                      (source_id,)).fetchone()
     if not r:
-        return UNSOURCED
+        return unsourced
     return {'id': r['id'], 'title': r['title'], 'publisher': r['publisher'], 'url': r['url'], 'license': r['license'],
             'usable_as_evidence': bool(r['usable_as_evidence'])}
 
@@ -434,12 +437,12 @@ def _cause_detail(conn: sqlite3.Connection, trouble_id: int, row: sqlite3.Row, c
     for m in conn.execute('SELECT * FROM remedies WHERE cause_id=? AND (crop_id IS NULL OR crop_id=?)',
                           (cid, crop_id if crop_id is not None else row['crop_id'])):
         rems.append({'kind': m['kind'], 'text': m['text'], 'caution': m['caution'],
-                     'uses_pesticide': bool(m['uses_pesticide']), 'source': source_info(conn, m['source_id']),
+                     'uses_pesticide': bool(m['uses_pesticide']), 'source': source_info(conn, m['source_id'], TROUBLE_UNSOURCED),
                      'provisional': bool(m['provisional']), 'wisdom': bool(m['wisdom'])})
     out = {
         'cause': row['name'], 'category': row['category'],
         'evidence_count': evidence,                 # 根拠にできる出典の件数（仮の行・根拠に使えない出典は数えない。0なら裏付けなし）
-        'sources': sources or UNSOURCED,
+        'sources': sources or TROUBLE_UNSOURCED,
         'provisional': bool(row['provisional']) or bool(row['tc_provisional']),
         'conditions': conds, 'remedies': rems,
     }
@@ -810,7 +813,7 @@ def ask(conn: sqlite3.Connection, query: str, crop: str | None = None, lang: str
         note.append('該当する情報がありません（データ未登録）。')
     if any(not p['has_source'] for p in result['passages']) or any(
             c['evidence_count'] == 0 for t in result['troubles'] for c in t['causes']):
-        note.append('根拠にできる出典がない項目（「出典未登録」または仮の行）は、確認できていません。記事や判断の根拠にする前に原典で確かめてください。')
+        note.append('根拠にできる出典がない項目（「困りごとの出典未登録」「出典未登録」または仮の行）は、確認できていません。記事や判断の根拠にする前に原典で確かめてください。')
     if any(p.get('warning') for p in result['passages']):
         note.append('warning の付いた文章は、疑いのある値（日英の食い違いなど）を含みます。原典で確かめてください。')
     if note:
@@ -844,7 +847,7 @@ def trouble(conn: sqlite3.Connection, query: str, crop: str | None = None, lang:
         out['note'] = ('該当する困りごとが登録されていません（原因とのつながりが未登録）。'
                        '関連しそうな既存の記述を related_passages に示します。')
     elif any(c['evidence_count'] == 0 for t in troubles for c in t['causes']):
-        out['note'] = '根拠にできる出典がない原因（「出典未登録」または仮の行）は、確認できていません。記事や判断の根拠にする前に原典で確かめてください。'
+        out['note'] = '根拠にできる出典がない原因（「困りごとの出典未登録」または仮の行）は、確認できていません。記事や判断の根拠にする前に原典で確かめてください。'
     if any(t.get('matched_by') == 'plain' for t in troubles):
         pn = '話し言葉の言い換えで当たった行があります。根拠は各原因の出典と引用箇所です。'
         out['note'] = f"{out['note']} {pn}" if out.get('note') else pn
