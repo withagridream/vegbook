@@ -1,0 +1,507 @@
+id,table_name,row_key,column_name,issue,action
+1,harvest_stats,crop_name=ダイコン|year=2007,"area_ha,shipment_t",作付面積が日本の耕地面積を超える異常値（取り込み不良の疑い・未修正）,hide
+2,harvest_stats,crop_name=ダイコン|year=2008,"area_ha,shipment_t",作付面積が日本の耕地面積を超える異常値（取り込み不良の疑い・未修正）,hide
+3,harvest_stats,crop_name=ダイコン|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+4,harvest_stats,crop_name=ダイコン|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+5,harvest_stats,crop_name=ダイコン|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+6,harvest_stats,crop_name=ダイコン|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+7,harvest_stats,crop_name=ダイコン|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+8,harvest_stats,crop_name=カブ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+9,harvest_stats,crop_name=カブ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+10,harvest_stats,crop_name=カブ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+11,harvest_stats,crop_name=カブ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+12,harvest_stats,crop_name=カブ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+13,harvest_stats,crop_name=にんじん|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+14,harvest_stats,crop_name=にんじん|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+15,harvest_stats,crop_name=にんじん|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+16,harvest_stats,crop_name=にんじん|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+17,harvest_stats,crop_name=にんじん|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+18,harvest_stats,crop_name=ゴボウ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+19,harvest_stats,crop_name=ゴボウ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+20,harvest_stats,crop_name=ゴボウ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+21,harvest_stats,crop_name=ゴボウ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+22,harvest_stats,crop_name=ゴボウ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+23,harvest_stats,crop_name=レンコン|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+24,harvest_stats,crop_name=レンコン|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+25,harvest_stats,crop_name=レンコン|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+26,harvest_stats,crop_name=レンコン|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+27,harvest_stats,crop_name=レンコン|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+28,harvest_stats,crop_name=ジャガイモ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+29,harvest_stats,crop_name=ジャガイモ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+30,harvest_stats,crop_name=ジャガイモ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+31,harvest_stats,crop_name=ジャガイモ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+32,harvest_stats,crop_name=ジャガイモ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+33,harvest_stats,crop_name=サトイモ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+34,harvest_stats,crop_name=サトイモ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+35,harvest_stats,crop_name=サトイモ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+36,harvest_stats,crop_name=サトイモ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+37,harvest_stats,crop_name=サトイモ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+38,harvest_stats,crop_name=白菜|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+39,harvest_stats,crop_name=白菜|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+40,harvest_stats,crop_name=白菜|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+41,harvest_stats,crop_name=白菜|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+42,harvest_stats,crop_name=白菜|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+43,harvest_stats,crop_name=小松菜|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+44,harvest_stats,crop_name=小松菜|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+45,harvest_stats,crop_name=小松菜|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+46,harvest_stats,crop_name=小松菜|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+47,harvest_stats,crop_name=小松菜|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+48,harvest_stats,crop_name=キャベツ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+49,harvest_stats,crop_name=キャベツ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+50,harvest_stats,crop_name=キャベツ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+51,harvest_stats,crop_name=キャベツ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+52,harvest_stats,crop_name=キャベツ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+53,harvest_stats,crop_name=チンゲン菜|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+54,harvest_stats,crop_name=チンゲン菜|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+55,harvest_stats,crop_name=チンゲン菜|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+56,harvest_stats,crop_name=チンゲン菜|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+57,harvest_stats,crop_name=チンゲン菜|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+58,harvest_stats,crop_name=ほうれん草|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+59,harvest_stats,crop_name=ほうれん草|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+60,harvest_stats,crop_name=ほうれん草|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+61,harvest_stats,crop_name=ほうれん草|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+62,harvest_stats,crop_name=ほうれん草|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+63,harvest_stats,crop_name=フキ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+64,harvest_stats,crop_name=フキ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+65,harvest_stats,crop_name=フキ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+66,harvest_stats,crop_name=フキ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+67,harvest_stats,crop_name=フキ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+68,harvest_stats,crop_name=春菊|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+69,harvest_stats,crop_name=春菊|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+70,harvest_stats,crop_name=春菊|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+71,harvest_stats,crop_name=春菊|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+72,harvest_stats,crop_name=春菊|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+73,harvest_stats,crop_name=セロリ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+74,harvest_stats,crop_name=セロリ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+75,harvest_stats,crop_name=セロリ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+76,harvest_stats,crop_name=セロリ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+77,harvest_stats,crop_name=セロリ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+78,harvest_stats,crop_name=アスパラガス|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+79,harvest_stats,crop_name=アスパラガス|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+80,harvest_stats,crop_name=アスパラガス|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+81,harvest_stats,crop_name=アスパラガス|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+82,harvest_stats,crop_name=アスパラガス|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+83,harvest_stats,crop_name=カリフラワー|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+84,harvest_stats,crop_name=カリフラワー|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+85,harvest_stats,crop_name=カリフラワー|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+86,harvest_stats,crop_name=カリフラワー|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+87,harvest_stats,crop_name=カリフラワー|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+88,harvest_stats,crop_name=ブロッコリー|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+89,harvest_stats,crop_name=ブロッコリー|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+90,harvest_stats,crop_name=ブロッコリー|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+91,harvest_stats,crop_name=ブロッコリー|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+92,harvest_stats,crop_name=ブロッコリー|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+93,harvest_stats,crop_name=レタス|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+94,harvest_stats,crop_name=レタス|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+95,harvest_stats,crop_name=レタス|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+96,harvest_stats,crop_name=レタス|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+97,harvest_stats,crop_name=レタス|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+98,harvest_stats,crop_name=ネギ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+99,harvest_stats,crop_name=ネギ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+100,harvest_stats,crop_name=ネギ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+101,harvest_stats,crop_name=ネギ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+102,harvest_stats,crop_name=ネギ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+103,harvest_stats,crop_name=ニラ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+104,harvest_stats,crop_name=ニラ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+105,harvest_stats,crop_name=ニラ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+106,harvest_stats,crop_name=ニラ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+107,harvest_stats,crop_name=ニラ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+108,harvest_stats,crop_name=玉ねぎ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+109,harvest_stats,crop_name=玉ねぎ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+110,harvest_stats,crop_name=玉ねぎ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+111,harvest_stats,crop_name=玉ねぎ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+112,harvest_stats,crop_name=玉ねぎ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+113,harvest_stats,crop_name=ニンニク|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+114,harvest_stats,crop_name=ニンニク|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+115,harvest_stats,crop_name=ニンニク|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+116,harvest_stats,crop_name=ニンニク|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+117,harvest_stats,crop_name=ニンニク|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+118,harvest_stats,crop_name=きゅうり|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+119,harvest_stats,crop_name=きゅうり|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+120,harvest_stats,crop_name=きゅうり|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+121,harvest_stats,crop_name=きゅうり|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+122,harvest_stats,crop_name=きゅうり|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+123,harvest_stats,crop_name=かぼちゃ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+124,harvest_stats,crop_name=かぼちゃ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+125,harvest_stats,crop_name=かぼちゃ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+126,harvest_stats,crop_name=かぼちゃ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+127,harvest_stats,crop_name=かぼちゃ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+128,harvest_stats,crop_name=ナス|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+129,harvest_stats,crop_name=ナス|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+130,harvest_stats,crop_name=ナス|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+131,harvest_stats,crop_name=ナス|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+132,harvest_stats,crop_name=ナス|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+133,harvest_stats,crop_name=トマト|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+134,harvest_stats,crop_name=トマト|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+135,harvest_stats,crop_name=トマト|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+136,harvest_stats,crop_name=トマト|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+137,harvest_stats,crop_name=トマト|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+138,harvest_stats,crop_name=ピーマン|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+139,harvest_stats,crop_name=ピーマン|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+140,harvest_stats,crop_name=ピーマン|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+141,harvest_stats,crop_name=ピーマン|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+142,harvest_stats,crop_name=ピーマン|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+143,harvest_stats,crop_name=とうもろこし|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+144,harvest_stats,crop_name=とうもろこし|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+145,harvest_stats,crop_name=とうもろこし|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+146,harvest_stats,crop_name=とうもろこし|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+147,harvest_stats,crop_name=とうもろこし|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+148,harvest_stats,crop_name=サヤインゲン|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+149,harvest_stats,crop_name=サヤインゲン|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+150,harvest_stats,crop_name=サヤインゲン|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+151,harvest_stats,crop_name=サヤインゲン|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+152,harvest_stats,crop_name=サヤインゲン|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+153,harvest_stats,crop_name=さやえんどう|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+154,harvest_stats,crop_name=さやえんどう|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+155,harvest_stats,crop_name=さやえんどう|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+156,harvest_stats,crop_name=さやえんどう|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+157,harvest_stats,crop_name=さやえんどう|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+158,harvest_stats,crop_name=そら豆|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+159,harvest_stats,crop_name=そら豆|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+160,harvest_stats,crop_name=そら豆|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+161,harvest_stats,crop_name=そら豆|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+162,harvest_stats,crop_name=そら豆|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+163,harvest_stats,crop_name=エダマメ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+164,harvest_stats,crop_name=エダマメ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+165,harvest_stats,crop_name=エダマメ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+166,harvest_stats,crop_name=エダマメ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+167,harvest_stats,crop_name=エダマメ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+168,harvest_stats,crop_name=しょうが|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+169,harvest_stats,crop_name=しょうが|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+170,harvest_stats,crop_name=しょうが|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+171,harvest_stats,crop_name=しょうが|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+172,harvest_stats,crop_name=しょうが|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+173,harvest_stats,crop_name=いちご|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+174,harvest_stats,crop_name=いちご|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+175,harvest_stats,crop_name=いちご|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+176,harvest_stats,crop_name=いちご|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+177,harvest_stats,crop_name=いちご|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+178,harvest_stats,crop_name=メロン|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+179,harvest_stats,crop_name=メロン|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+180,harvest_stats,crop_name=メロン|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+181,harvest_stats,crop_name=メロン|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+182,harvest_stats,crop_name=メロン|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+183,harvest_stats,crop_name=スイカ|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+184,harvest_stats,crop_name=スイカ|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+185,harvest_stats,crop_name=スイカ|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+186,harvest_stats,crop_name=スイカ|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+187,harvest_stats,crop_name=スイカ|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+188,harvest_stats,crop_name=ダイコン|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+189,harvest_stats,crop_name=ダイコン|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+190,harvest_stats,crop_name=カブ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+191,harvest_stats,crop_name=カブ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+192,harvest_stats,crop_name=にんじん|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+193,harvest_stats,crop_name=にんじん|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+194,harvest_stats,crop_name=ゴボウ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+195,harvest_stats,crop_name=ゴボウ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+196,harvest_stats,crop_name=レンコン|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+197,harvest_stats,crop_name=レンコン|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+198,harvest_stats,crop_name=ジャガイモ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+199,harvest_stats,crop_name=ジャガイモ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+200,harvest_stats,crop_name=サトイモ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+201,harvest_stats,crop_name=サトイモ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+202,harvest_stats,crop_name=白菜|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+203,harvest_stats,crop_name=白菜|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+204,harvest_stats,crop_name=小松菜|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+205,harvest_stats,crop_name=小松菜|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+206,harvest_stats,crop_name=キャベツ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+207,harvest_stats,crop_name=キャベツ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+208,harvest_stats,crop_name=チンゲン菜|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+209,harvest_stats,crop_name=チンゲン菜|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+210,harvest_stats,crop_name=ほうれん草|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+211,harvest_stats,crop_name=ほうれん草|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+212,harvest_stats,crop_name=フキ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+213,harvest_stats,crop_name=フキ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+214,harvest_stats,crop_name=春菊|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+215,harvest_stats,crop_name=春菊|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+216,harvest_stats,crop_name=セロリ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+217,harvest_stats,crop_name=セロリ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+218,harvest_stats,crop_name=アスパラガス|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+219,harvest_stats,crop_name=アスパラガス|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+220,harvest_stats,crop_name=カリフラワー|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+221,harvest_stats,crop_name=カリフラワー|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+222,harvest_stats,crop_name=ブロッコリー|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+223,harvest_stats,crop_name=ブロッコリー|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+224,harvest_stats,crop_name=レタス|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+225,harvest_stats,crop_name=レタス|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+226,harvest_stats,crop_name=ネギ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+227,harvest_stats,crop_name=ネギ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+228,harvest_stats,crop_name=ニラ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+229,harvest_stats,crop_name=ニラ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+230,harvest_stats,crop_name=玉ねぎ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+231,harvest_stats,crop_name=玉ねぎ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+232,harvest_stats,crop_name=ニンニク|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+233,harvest_stats,crop_name=ニンニク|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+234,harvest_stats,crop_name=きゅうり|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+235,harvest_stats,crop_name=きゅうり|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+236,harvest_stats,crop_name=かぼちゃ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+237,harvest_stats,crop_name=かぼちゃ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+238,harvest_stats,crop_name=ナス|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+239,harvest_stats,crop_name=ナス|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+240,harvest_stats,crop_name=トマト|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+241,harvest_stats,crop_name=トマト|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+242,harvest_stats,crop_name=ピーマン|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+243,harvest_stats,crop_name=ピーマン|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+244,harvest_stats,crop_name=とうもろこし|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+245,harvest_stats,crop_name=とうもろこし|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+246,harvest_stats,crop_name=サヤインゲン|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+247,harvest_stats,crop_name=サヤインゲン|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+248,harvest_stats,crop_name=さやえんどう|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+249,harvest_stats,crop_name=さやえんどう|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+250,harvest_stats,crop_name=そら豆|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+251,harvest_stats,crop_name=そら豆|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+252,harvest_stats,crop_name=エダマメ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+253,harvest_stats,crop_name=エダマメ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+254,harvest_stats,crop_name=しょうが|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+255,harvest_stats,crop_name=しょうが|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+256,harvest_stats,crop_name=いちご|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+257,harvest_stats,crop_name=いちご|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+258,harvest_stats,crop_name=メロン|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+259,harvest_stats,crop_name=メロン|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+260,harvest_stats,crop_name=スイカ|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+261,harvest_stats,crop_name=スイカ|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+262,harvest_stats,crop_name=ヤマイモ（長いも）|year=2014,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+263,harvest_stats,crop_name=ヤマイモ（長いも）|year=2015,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+264,harvest_stats,crop_name=ヤマイモ（長いも）|year=2016,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+265,harvest_stats,crop_name=ヤマイモ（長いも）|year=2017,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+266,harvest_stats,crop_name=ヤマイモ（長いも）|year=2018,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+267,harvest_stats,crop_name=ヤマイモ（長いも）|year=2019,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+268,harvest_stats,crop_name=ヤマイモ（長いも）|year=2020,"area_ha,harvest_t,shipment_t",取り込み不良の疑い・未修正：2014〜2020年は別の作物の値が入っている可能性があるため、値を返していません。（e-Stat の原典で確認してください）,hide
+269,harvest_stats,crop_name=いちご|year=2023,"area_ha,harvest_t,shipment_t",前後の年の約4倍で、値の取り込み不良の疑い（未修正）,hide
+270,climate_monthly,month=1|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+271,climate_monthly,month=2|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+272,climate_monthly,month=3|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+273,climate_monthly,month=4|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+274,climate_monthly,month=5|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+275,climate_monthly,month=6|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+276,climate_monthly,month=7|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+277,climate_monthly,month=8|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+278,climate_monthly,month=9|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+279,climate_monthly,month=10|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+280,climate_monthly,month=11|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+281,climate_monthly,month=12|region=九州北部|year=2010,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+282,climate_monthly,month=1|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+283,climate_monthly,month=2|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+284,climate_monthly,month=3|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+285,climate_monthly,month=4|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+286,climate_monthly,month=5|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+287,climate_monthly,month=6|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+288,climate_monthly,month=7|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+289,climate_monthly,month=8|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+290,climate_monthly,month=9|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+291,climate_monthly,month=10|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+292,climate_monthly,month=11|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+293,climate_monthly,month=12|region=九州北部|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+294,climate_monthly,month=1|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+295,climate_monthly,month=2|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+296,climate_monthly,month=3|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+297,climate_monthly,month=4|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+298,climate_monthly,month=5|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+299,climate_monthly,month=6|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+300,climate_monthly,month=7|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+301,climate_monthly,month=8|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+302,climate_monthly,month=9|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+303,climate_monthly,month=10|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+304,climate_monthly,month=11|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+305,climate_monthly,month=12|region=東北|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+306,climate_monthly,month=1|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+307,climate_monthly,month=2|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+308,climate_monthly,month=3|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+309,climate_monthly,month=4|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+310,climate_monthly,month=5|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+311,climate_monthly,month=6|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+312,climate_monthly,month=7|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+313,climate_monthly,month=8|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+314,climate_monthly,month=9|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+315,climate_monthly,month=10|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+316,climate_monthly,month=11|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+317,climate_monthly,month=12|region=北海道|year=2006,precipitation,取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+318,climate_monthly,month=1|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+319,climate_monthly,month=2|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+320,climate_monthly,month=3|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+321,climate_monthly,month=4|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+322,climate_monthly,month=5|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+323,climate_monthly,month=6|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+324,climate_monthly,month=7|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+325,climate_monthly,month=8|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+326,climate_monthly,month=9|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+327,climate_monthly,month=10|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+328,climate_monthly,month=11|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+329,climate_monthly,month=12|region=北海道|year=2011,"avg_temp,precipitation",取り込み不良の疑い・未修正：この地域・年は月の値が列ずれしている可能性があるため、該当の値を返していません。,hide
+330,cause_conditions,id=6,\N,原因が「高温」なのに条件が air_temp_c<=20（向きが逆）。仮の行の誤りのため外した,removed
+331,cause_conditions,id=7,\N,原因が「高温 20℃以下が適温」の仮抽出で、条件が作物の温度上限との比較に変換されており意味が合わない。外した,removed
+332,cause_conditions,id=20,\N,保存中の原因（収穫後の高温・光）を、栽培中の温度（crops.temp_max）と比べている。外した,removed
+333,cause_conditions,id=21,\N,保存中の原因（親芋・子芋の保存で低温5℃以下）を、栽培中の気温（air_temp_c<=5）と比べている。外した,removed
+334,cause_conditions,id=22,\N,保存中の原因（親芋・子芋の保存で低温5℃以下）を、栽培中の最低温度（crops.temp_min）と比べている。外した,removed
+335,troubles,id=59,\N,収穫後の「困りごと」ではない（作物の文章を機械的に切り出した仮の行）。外した,removed
+336,troubles,id=118,\N,収穫後の「困りごと」ではない（「甘みが増す」は症状ではない）。外した,removed
+337,troubles,id=164,\N,収穫後の「困りごと」ではない（「冷蔵は不向き」は注意書きの文）。外した,removed
+338,troubles,id=174,\N,収穫後の「困りごと」ではない（「常温で1週間」は保存期間の記述）。外した,removed
+339,trouble_causes,id=66,\N,外した困りごと（troubles 59）に付いていた仮のつながり。外した,removed
+340,trouble_causes,id=128,\N,外した困りごと（troubles 118）に付いていた仮のつながり。外した,removed
+341,trouble_causes,id=174,\N,外した困りごと（troubles 164）に付いていた仮のつながり。外した,removed
+342,trouble_causes,id=184,\N,外した困りごと（troubles 174）に付いていた仮のつながり。外した,removed
+343,glossary,term=BT剤,"plain_ja,plain_en",出典のない効き目・安全性の断定（人体・環境への影響が極めて少ない／天然由来／にだけ効く／蜂や哺乳類に害がない）を外し、ラベル確認の注意を足した,note
+344,glossary,term=木酢液,"plain_ja,plain_en",出典のない効き目・安全性の断定（忌避する効果がある／天然素材で有機栽培でも使える／土壌改良に使う）を外した,note
+345,causes,id=44,\N,どの困りごと（troubles）にもつながっていない孤立した仮の原因。つながっていた困りごと（収穫後の困りごとでない仮の行）を外したため。一次資料から出典つきで入れ直すときに整理する,note
+346,causes,id=88,\N,どの困りごと（troubles）にもつながっていない孤立した仮の原因。つながっていた困りごと（収穫後の困りごとでない仮の行）を外したため。一次資料から出典つきで入れ直すときに整理する,note
+347,causes,id=92,\N,どの困りごと（troubles）にもつながっていない孤立した仮の原因。つながっていた困りごと（収穫後の困りごとでない仮の行）を外したため。一次資料から出典つきで入れ直すときに整理する,note
+348,troubles,id=58,phase,発芽・緑化する（ジャガイモ）の phase を growing から postharvest に直した。原因は収穫後の保存（高温・光）のため。緑化（ソラニン）は一次資料から出典つきで入れ直す予定,note
+349,crops,name=そら豆,"harvest_sign,harvest_sign_en",収穫の目安の記述（さやが上を向いて45度になったら収穫）が、同じ作物の失敗ポイント（上を向いている間は未熟）と矛盾する疑いがあるため、値を返していません（未修正）。一次資料で確かめ直す予定,hide
+350,crops,name=カモミール,days_to_harvest,日数60日が、播種9〜10月・収穫4〜6月と合わない疑い（秋まきなら約200日になる）。未修正。一次資料で確かめ直す予定,note
+351,crops,name=ジャガイモ,days_to_harvest,日数60日が、収穫の目安の本文「植え付けから約90〜100日」と合わない疑い。未修正。一次資料で確かめ直す予定,note
+352,crops,name=ゴボウ,days_to_harvest,日数120日が、播種3〜4月・収穫10〜12月（180日以上）と合わない疑い。未修正。一次資料で確かめ直す予定,note
+353,crops,name=とうもろこし,days_to_harvest,日数60日は、一般的な目安より短い疑い（推測。未確認）。一次資料で確かめ直す予定,note
+354,crops,name=ほうれん草,"harvest_start,harvest_end",収穫月が1〜12月（通年）は、実際の収穫期を調べずに置いた仮の値の疑い。一次資料で確かめ直す予定,note
+355,crops,name=ダイコン,"harvest_start,harvest_end",収穫月が1〜12月（通年）は、実際の収穫期を調べずに置いた仮の値の疑い。一次資料で確かめ直す予定,note
+356,crops,name=キャベツ,"harvest_start,harvest_end",収穫月が1〜12月（通年）は、実際の収穫期を調べずに置いた仮の値の疑い。一次資料で確かめ直す予定,note
+357,crops,name=ネギ,"harvest_start,harvest_end",収穫月が1〜12月（通年）は、実際の収穫期を調べずに置いた仮の値の疑い。一次資料で確かめ直す予定,note
+358,crops,name=白菜,"harvest_start,harvest_end",収穫月が1〜12月（通年）は、実際の収穫期を調べずに置いた仮の値の疑い。一次資料で確かめ直す予定,note
+359,crops,name=豆苗,"harvest_start,harvest_end",収穫月が1〜12月（通年）は、実際の収穫期を調べずに置いた仮の値の疑い。一次資料で確かめ直す予定,note
+360,crops,name=かいわれ大根,"harvest_start,harvest_end",収穫月が1〜12月（通年）は、実際の収穫期を調べずに置いた仮の値の疑い。一次資料で確かめ直す予定,note
+361,crops,name=カブ,"sow_start,sow_end",播種月に秋まきが抜けている疑い（関東の表をそのまま写した値で、春まきだけが登録されている）。一次資料で確かめ直す予定,note
+362,crops,name=にんじん,"sow_start,sow_end",播種月に秋まきが抜けている疑い（関東の表をそのまま写した値で、春まきだけが登録されている）。一次資料で確かめ直す予定,note
+363,crops,name=小松菜,"sow_start,sow_end,harvest_start,harvest_end",播種の時期ごとの収穫月の区別がない（播種と収穫の月の幅がほぼ同じ形で登録されている）。一次資料で確かめ直す予定／月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+364,crops,name=チンゲン菜,"sow_start,sow_end,harvest_start,harvest_end",播種の時期ごとの収穫月の区別がない（播種と収穫の月の幅がほぼ同じ形で登録されている）。一次資料で確かめ直す予定,note
+365,crops,name=水菜,"sow_start,sow_end,harvest_start,harvest_end",播種の時期ごとの収穫月の区別がない（播種と収穫の月の幅がほぼ同じ形で登録されている）。一次資料で確かめ直す予定,note
+366,crops,name=パクチョイ,"sow_start,sow_end,harvest_start,harvest_end",播種の時期ごとの収穫月の区別がない（播種と収穫の月の幅がほぼ同じ形で登録されている）。一次資料で確かめ直す予定,note
+367,crops,name=シシトウ,"sunlight_en,watering_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+368,crops,name=ほうれん草,"storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+369,crops,name=ピーマン,"storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+370,crops,name=まくわうり,"sunlight_en,watering_en,storage_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+371,crops,name=レタス,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+372,crops,name=にんじん,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+373,crops,name=カブ,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+374,crops,name=ダイコン,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+375,crops,name=小松菜,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+376,crops,name=玉レタス,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+377,crops,name=キャベツ,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+378,crops,name=きゅうり,"watering_en,storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+379,crops,name=スティックセニョール,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+380,crops,name=しょうが,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+381,crops,name=エダマメ,"sunlight_en,storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+382,crops,name=ミニトマト,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+383,crops,name=おくら,"sunlight_en,storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+384,crops,name=ナス,"sunlight_en,storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+385,crops,name=とうもろこし,"sunlight_en,storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+386,crops,name=落花生,"sunlight_en,storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+387,crops,name=モロヘイヤ,"storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+388,crops,name=ジャガイモ,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+389,crops,name=サツマイモ,"sunlight_en,storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+390,crops,name=ヤマイモ（長いも）,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+391,crops,name=サトイモ,"storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+392,crops,name=ニンニク,"watering_en,storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+393,crops,name=玉ねぎ,"watering_en,storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+394,crops,name=ネギ,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+395,crops,name=白菜,"storage_en,harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+396,crops,name=ズッキーニ,storage_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+397,crops,name=パプリカ,watering_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+398,crops,name=唐辛子,storage_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+399,crops,name=ゴーヤ,watering_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+400,crops,name=スイカ,storage_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+401,crops,name=アスパラガス,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+402,crops,name=へちま,"watering_en,storage_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+403,crops,name=春菊,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+404,crops,name=芽キャベツ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+405,crops,name=フキ,"harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+406,crops,name=クレソン,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+407,crops,name=パースニップ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+408,crops,name=ゴボウ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+409,crops,name=ミョウガ,harvest_sign_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+410,crops,name=ラッキョウ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+411,crops,name=コールラビ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+412,crops,name=セロリアック,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+413,crops,name=ワサビ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+414,crops,name=シソ,harvest_sign_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+415,crops,name=バジル,harvest_sign_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+416,crops,name=パセリ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+417,crops,name=チャイブ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+418,crops,name=セージ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+419,crops,name=ラベンダー,"harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+420,crops,name=スナップエンドウ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+421,crops,name=白花豆,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+422,crops,name=キクイモ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+423,crops,name=こんにゃく,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+424,crops,name=クワイ,harvest_sign_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+425,crops,name=ヤーコン,"harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+426,crops,name=タロイモ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+427,crops,name=ムカゴ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+428,crops,name=ツクネイモ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+429,crops,name=自然薯,"harvest_sign_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+430,crops,name=キャッサバ,failure_points_en,日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
+431,crops,name=シシトウ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+432,crops,name=ほうれん草,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+433,crops,name=ピーマン,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+434,crops,name=まくわうり,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+435,crops,name=レタス,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+436,crops,name=にんじん,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+437,crops,name=カブ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+438,crops,name=ダイコン,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+439,crops,name=玉レタス,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+440,crops,name=キャベツ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+441,crops,name=きゅうり,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+442,crops,name=スティックセニョール,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+443,crops,name=しょうが,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+444,crops,name=エダマメ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+445,crops,name=ミニトマト,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+446,crops,name=おくら,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+447,crops,name=ナス,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+448,crops,name=とうもろこし,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+449,crops,name=落花生,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+450,crops,name=モロヘイヤ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+451,crops,name=ジャガイモ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+452,crops,name=サツマイモ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+453,crops,name=ヤマイモ（長いも）,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+454,crops,name=サトイモ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+455,crops,name=ニンニク,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+456,crops,name=玉ねぎ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+457,crops,name=ネギ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+458,crops,name=白菜,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
+459,trouble_causes,id=191,locator,原文表記は「収獲期」（出典10の表）。「収穫期」の誤記と判断,note
+460,causes,id=106,name,原因名は原文表記「収獲期」のまま。「収穫期」の誤記と判断,note
+461,trouble_causes,id=211,locator,原文表記は「すでにに」（p.66）。「すでに」の重複と判断,note
+462,trouble_causes,id=251,locator,原文表記は「晩生種はど」（p.162）。「晩生種ほど」の誤植と判断,note
+463,trouble_causes,id=382,locator,原文表記は「ホウソ」（p.154）。「ホウ素」の誤植と判断,note
+464,causes,id=271,name,原因名は原文表記「ホウソ」のまま。「ホウ素」の誤植と判断,note
+465,trouble_causes,id=540,locator,原文表記は「倒伏するする」（p.272）。「倒伏する」の重複と判断,note
+466,troubles,id=369,symptom,原文に終止形がない（「積雪による葉の損傷が大きく病害の原因となる」）ため、連用形のまま,note
+467,troubles,id=408,symptom,原文に終止形がない（「遅れると初期生育が劣り、風害や乾燥に弱くなる」）ため、連用形のまま,note
+468,troubles,id=410,symptom,原文に終止形がない（「連続して行うと球皮が破れ、商品価値を低下させる」）ため、連用形のまま,note
+469,troubles,id=406,symptom,原文に終止形がない（「貯蔵中の減量も大きく腐敗も多い」）ため、連用形のまま,note
+470,causes,id=434,name,原因名だけでは主語が読めない（収穫が遅過ぎる）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
+471,causes,id=435,name,原因名だけでは主語が読めない（植え付けが浅い）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
+472,troubles,id=405,symptom,原文に終止形がなく連用形のまま,note
+473,causes,id=480,name,原因名だけでは主語が読めない（基肥量が多すぎる）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
+474,causes,id=472,name,原文表記は「草勢低下した場、」（p.78）。「場合」の脱落と判断,note
+475,causes,id=516,name,原文表記は「ホウソ」（p.95）。「ホウ素」の誤植と判断,note
+476,troubles,id=439,symptom,原文に終止形がなく連用形のまま,note
+477,troubles,id=441,symptom,原文に終止形がなく連用形のまま,note
+478,troubles,id=466,symptom,原文に終止形がなく連用形のまま,note
+479,troubles,id=468,symptom,原文に終止形がなく連用形のまま,note
+480,causes,id=526,name,原因名だけでは主語が読めない（硬化期から横ネット発生期までの灌水）。原文に短い連続の語がないため短いまま。locatorで補う。一括変換で扱う,note
+481,troubles,id=458,symptom,p.95の見出しは「肩ふくらみ果」、同じ項の本文は「片ふくらみ果」。同じ症状として458にまとめた,note
+482,troubles,id=474,symptom,p.77のウリノメイガ「葉をつづり合わせたり」は症状名として入れていない。原文が連用形「〜たり」で言い切りの形がないため。この行の「芽基部の中に潜り込んで食害」も原文は「食害したり」と連用形のまま,note
+483,causes,id=532,name,原文に終止形がなく連用形のまま,note
+484,troubles,id=480,symptom,スイカの「活着を遅れさせる」（480・原因は定植直前や直後の摘心）・「活着を阻害する」（463・原因は深植え）・「活着不良」（464・原因は地温低下）は、原文の語と原因が別。意味は近いが別の行にしている,note
+485,causes,id=538,name,原因名の主語を補った（原文の連続した語「台と穂の両者の断面が圧着された状態が望ましく、この程度が弱い」）。長めの原因名のまま。一括変換で扱う,note
+486,causes,id=552,name,原因名は原文の連続した語「それ以上の大きさ」だけにした（前の文「摘果時期は果実が指で「ＯＫサイン」をつくったときの円（親指と人指し指で作った円）の大きさまでに行なう」は指示文のため原因名に入れない）。何の大きさかは trouble_causes 711 の likelihood_note に原文の引用で残した。一括変換で扱う,note
+487,troubles,id=505,symptom,原文に終止形がなく連用形のまま,note
+488,troubles,id=484,symptom,原文（p.110）に害虫名がない,note
+489,troubles,id=521,symptom,原文に終止形がなく連用形のまま,note
+490,troubles,id=523,symptom,原文に終止形がなく連用形のまま,note
+491,troubles,id=518,symptom,原文（p.322）に症状の記述がなく、病名を症状名にした。原因は「発生が多い」条件（涼しい時期・酸性土壌）,note
+492,troubles,id=519,symptom,病名を症状名にした。原文（p.322）の症状の記述は「葉は萎凋枯死する」（520）で、この行は病原菌の持ち込みを原因にした,note
+493,troubles,id=528,symptom,原文（p.322）は害虫名と「寄生する」だけで、被害の症状の記述がない。原因は害虫名（既存の458）,note
+494,causes,id=574,name,原文は「酸性が強い。」で、何の酸性かの主語がない（リンの要因欄）。要素は likelihood_note に引用,note
+495,causes,id=591,name,原文は「含量が不足している。」で、何の含量かの主語が読めない（ホウ素の要因欄の先頭）。要素は likelihood_note に引用,note
+496,causes,id=580,name,原文は「酸性土壌で発生しやすい。」で、原因というより発生傾向の記述（カルシウムの要因欄）,note
+497,troubles,id=536,symptom,原文の作物別事例は「葉色の変化」の見出しの下の色の語（濃緑色・赤紫色）だけ。症状名はこの語のまま,note
+498,troubles,id=537,symptom,原文の作物別事例は「葉色の変化」の見出しの下の色の語（濃緑色・赤紫色）だけ。症状名はこの語のまま,note
+499,troubles,id=538,symptom,原文の作物別事例は「葉色の変化」の見出しの下の色の語（濃緑色・赤紫色）だけ。症状名はこの語のまま,note
+500,troubles,id=539,symptom,原文の作物別事例は「葉色の変化」の見出しの下の色の語（濃緑色・赤紫色）だけ。症状名はこの語のまま,note
+501,troubles,id=540,symptom,原文の作物別事例は「葉色の変化」の見出しの下の色の語（濃緑色・赤紫色）だけ。症状名はこの語のまま,note
+502,troubles,id=546,symptom,原文「外葉の黄化、褐変」は読点でつながる語を分けずに1つの症状名にした。基準：読点で並ぶ語が別々の症状名なら分け、同じ部位で症状が進む経過なら分けない,note
+503,sources,id=25,usable_as_evidence,表−４「要素の過剰症状」（p.31）は作物別事例の欄があるが要因の欄がなく、原因を原文の語で付けられないため保留。引いている行は0件,note
+504,sources,id=24,usable_as_evidence,表−３の作物別事例「結球葉菜類：縁腐れ、芯腐れ」は作物表にない総称で、キャベツ・白菜などへの割り当ては推測になるため入れていない,note
+505,troubles,id=530,symptom,同じ意味の既存行あり（ナスの260「短花柱花が多くなる」）。原文の語のまま別行とし、まとめるかは一括変換で扱う,note
+506,troubles,id=531,symptom,同じ意味の既存行あり（きゅうりの180「曲がり果（不整形果）」）。原文の語のまま別行とし、まとめるかは一括変換で扱う,note
