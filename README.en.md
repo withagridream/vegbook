@@ -106,6 +106,13 @@ python vegbook.py --help
 
 > On Windows, if `python` is not recognized, try `python3` instead.
 
+### Which script to use when
+
+- **Everyday use**: `vegbook.py` (command line) and `mcp_server.py` (MCP server). `vegbook.db` is included, so no build is needed.
+- **After editing data (`data/*.csv`)**: run `build_db.py` (rebuild `vegbook.db`) → `verify_roundtrip.py` (round-trip check) → `check_questions.py` (acceptance check), in that order. See MANUAL.en.md, section 4.
+- **Importing external data**: `collect_climate.py` (JMA) and `collect_harvest.py` (e-Stat, API key required). See "Importing external data" in MANUAL.en.md, section 4.
+- The old import scripts (such as `build_glossary.py`) are retired and not included in this branch. Their history is in the `2.0_in_develop` branch.
+
 ---
 
 ## Commands

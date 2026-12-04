@@ -532,7 +532,7 @@ Rows with `provisional=1` in troubles / causes / storage were cut mechanically o
 
 ### Retired scripts
 
-`expand_crops.py` and `enrich_crops.py` are records of past imports; do not run them (`enrich_crops.py` overwrites text columns unconditionally and refuses to run without `VEGBOOK_LEGACY_OVERWRITE=1`). `build_glossary.py` and `enrich_*.py` are likewise no longer the source of truth.
+`expand_crops.py`, `build_glossary.py`, `enrich_crops.py`, `enrich_en.py`, `enrich_companions.py` and `enrich_companion_en.py` are records of past imports. They were retired when the source of truth moved to `data/*.csv` and are not included in this branch (their history is in the `2.0_in_develop` branch). To change data, edit `data/*.csv` and run `build_db.py`.
 
 ### Importing external data
 

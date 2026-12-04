@@ -108,6 +108,13 @@ python vegbook.py --help
 
 > Windows の場合、`python` が認識されないときは `python3` に置き換えてください。
 
+### スクリプトの使いどころ
+
+- **普段使う**：`vegbook.py`（コマンドライン）・`mcp_server.py`（MCP サーバー）。`vegbook.db` は同梱済みなので、ビルドは要りません。
+- **データ（`data/*.csv`）を直したとき**：`build_db.py`（`vegbook.db` を作り直す）→ `verify_roundtrip.py`（往復一致の検査）→ `check_questions.py`（検収）の順に実行します。詳しくは MANUAL.md 第4章。
+- **外部データを取り込むとき**：`collect_climate.py`（気象庁）・`collect_harvest.py`（e-Stat・APIキー必要）。MANUAL.md 第4章「外部データの取り込み」を参照してください。
+- 過去の取り込み用スクリプト（`build_glossary.py` など）は引退したため、このブランチには含めていません。履歴は `2.0_in_develop` ブランチにあります。
+
 ---
 
 ## コマンド一覧

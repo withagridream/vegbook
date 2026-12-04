@@ -537,8 +537,7 @@ python3 export_csv.py [DB] [出力先] [--force]  # DB を CSV に書き出す�
 
 ### 引退したスクリプト
 
-`expand_crops.py`・`build_glossary.py`・`enrich_crops.py`・`enrich_en.py`・`enrich_companions.py`・`enrich_companion_en.py` は過去の取り込み記録です。
-正本は `data/*.csv` なので、どれも実行するとエラーで止まり「正本は data/*.csv」と表示します（生成物の vegbook.db を直接書き換えないため）。
+`expand_crops.py`・`build_glossary.py`・`enrich_crops.py`・`enrich_en.py`・`enrich_companions.py`・`enrich_companion_en.py` は過去の取り込み記録です。正本が `data/*.csv` に移ったため引退し、このブランチには含めていません（履歴は `2.0_in_develop` ブランチにあります）。データを直すときは `data/*.csv` を編集して `build_db.py` を実行してください。
 
 ### 外部データの取り込み
 
