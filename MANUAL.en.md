@@ -46,7 +46,7 @@ cd vegbook
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install mcp
+pip install -r requirements.txt   # installs the MCP version pinned in requirements.txt
 ```
 
 **Step 3: Add vegbook to the configuration file**
@@ -164,7 +164,7 @@ The system Python is likely being used instead of the virtual environment's Pyth
 Install `mcp` using the Python specified in `command`:
 
 ```bash
-/absolute/path/to/vegbook/.venv/bin/pip install mcp
+/absolute/path/to/vegbook/.venv/bin/pip install -r /absolute/path/to/vegbook/requirements.txt
 ```
 
 **`vegbook.db` not found error**

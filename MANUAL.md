@@ -46,7 +46,7 @@ cd vegbook
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install mcp
+pip install -r requirements.txt   # MCP の版を requirements.txt にそろえて入れる
 ```
 
 **Step 3: 設定ファイルに vegbook を追記する**
@@ -164,7 +164,7 @@ OS別の設定例：
 `command` に指定したパスの python で mcp をインストールする。
 
 ```bash
-/絶対パス/vegbook/.venv/bin/pip install mcp
+/絶対パス/vegbook/.venv/bin/pip install -r /絶対パス/vegbook/requirements.txt
 ```
 
 **`vegbook.db` が見つからないエラーが出る**
