@@ -34,12 +34,11 @@ id,crop_id,alias,lang,kind
 33,10,Komatsuna,en,name_en_part
 34,10,Japanese Mustard Spinach,en,name_en_part
 35,10,こまつな,ja,variant
-36,11,玉レタス,ja,name
-37,11,Head Lettuce (Iceberg-type),en,name_en
-38,11,Head Lettuce,en,name_en_part
-39,11,Iceberg-type,en,name_en_part
-40,11,結球レタス,ja,alias
-41,11,Iceberg lettuce,en,alias
+36,6,玉レタス,ja,alias
+37,6,Head Lettuce (Iceberg-type),en,alias
+38,6,Head Lettuce,en,alias
+40,6,結球レタス,ja,alias
+41,6,Iceberg lettuce,en,alias
 42,12,キャベツ,ja,name
 43,12,Cabbage,en,name_en
 44,13,きゅうり,ja,name
@@ -437,7 +436,7 @@ id,crop_id,alias,lang,kind
 436,89,れんずまめ,ja,variant
 437,33,とうがらし,ja,variant
 438,87,あずき,ja,variant
-439,11,たまれたす,ja,variant
+439,6,たまれたす,ja,variant
 440,91,しろはなまめ,ja,variant
 441,30,はくさい,ja,variant
 442,106,くうしんさい,ja,variant

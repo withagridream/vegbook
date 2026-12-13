@@ -17,7 +17,6 @@ id,crop_id,method,steps,duration_min_days,duration_max_days,temp_c_min,temp_c_ma
 16,9,room,冷暗所で立てて保存も可,\N,\N,\N,\N,\N,\N,ja,1,0,\N
 17,10,refrigerate,冷蔵庫の野菜室で3〜5日,3,5,\N,\N,\N,\N,ja,1,0,\N
 18,10,freeze,茹でて冷凍保存可（1ヶ月）,30,30,\N,\N,\N,\N,ja,1,0,\N
-19,11,refrigerate,芯をくり抜き濡れたキッチンペーパーを詰め、ポリ袋に入れて冷蔵4〜5日,4,5,\N,\N,\N,\N,ja,1,0,\N
 20,12,refrigerate,芯をくり抜き濡れたキッチンペーパーを詰めて冷蔵1〜2週間,7,14,\N,\N,\N,\N,ja,1,0,\N
 21,13,refrigerate,冷蔵庫の野菜室で3〜5日,3,5,\N,\N,\N,\N,ja,1,0,\N
 22,14,refrigerate,冷蔵庫の野菜室で3〜5日,3,5,\N,\N,\N,\N,ja,1,0,\N

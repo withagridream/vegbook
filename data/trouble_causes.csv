@@ -24,8 +24,7 @@ id,trouble_id,cause_id,crop_id,likelihood_note,source_id,provisional,locator
 23,21,17,10,\N,\N,1,\N
 24,22,18,10,\N,\N,1,\N
 25,23,19,10,\N,\N,1,\N
-26,24,20,11,\N,\N,1,\N
-27,25,21,11,\N,\N,1,\N
+27,25,21,6,\N,\N,1,\N
 28,26,17,12,\N,\N,1,\N
 29,27,22,12,\N,\N,1,\N
 30,28,23,13,\N,\N,1,\N

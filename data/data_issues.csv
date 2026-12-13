@@ -374,7 +374,6 @@ id,table_name,row_key,column_name,issue,action
 373,crops,name=カブ,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
 374,crops,name=ダイコン,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
 375,crops,name=小松菜,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
-376,crops,name=玉レタス,"storage_en,failure_points_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
 377,crops,name=キャベツ,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
 378,crops,name=きゅうり,"watering_en,storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
 379,crops,name=スティックセニョール,"storage_en,harvest_sign_en",日本語欄と英語欄で数字が食い違っている（英語欄は翻訳ではなく別に書かれた文章）。どちらが正しいか未確認。一次資料で確かめ直す予定,note
@@ -437,7 +436,6 @@ id,table_name,row_key,column_name,issue,action
 436,crops,name=にんじん,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
 437,crops,name=カブ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
 438,crops,name=ダイコン,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
-439,crops,name=玉レタス,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
 440,crops,name=キャベツ,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
 441,crops,name=きゅうり,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note
 442,crops,name=スティックセニョール,"sow_start,sow_end,harvest_start,harvest_end",月データは個人サイト（権利未確認）由来で、根拠に使えない。公的資料の値に入れ替える予定（未修正）,note

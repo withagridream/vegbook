@@ -36,10 +36,6 @@ crop_id,field,source_id,provisional,locator
 10,harvest_start,1,1,\N
 10,sow_end,1,1,\N
 10,sow_start,1,1,\N
-11,harvest_end,1,1,\N
-11,harvest_start,1,1,\N
-11,sow_end,1,1,\N
-11,sow_start,1,1,\N
 12,harvest_end,1,1,\N
 12,harvest_start,1,1,\N
 12,sow_end,1,1,\N

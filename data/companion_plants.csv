@@ -18,7 +18,6 @@ id,crop_id,companion_id,effect,is_positive,effect_en
 17,2,27,アブラムシ・ハダニを忌避。害虫被害を軽減する,1,"Garlic repels aphids and spider mites, reducing pest damage."
 18,2,29,根圏拮抗菌が疫病を抑制する,1,Rhizosphere antagonistic bacteria suppress phytophthora blight.
 19,12,6,レタスのフィトンチッドがアオムシ・コナガを忌避。互いに生育を助ける,1,Phytoncides from lettuce repel cabbage white caterpillars and diamondback moths; mutually beneficial growth.
-20,12,11,レタスのフィトンチッドがアオムシ・コナガを忌避する,1,Phytoncides from head lettuce repel cabbage white caterpillars and diamondback moths.
 21,12,9,同じアブラナ科でキスジノミハムシが集中する。混植は被害を拡大させる,0,Same family (Brassicaceae); striped flea beetles concentrate on both. Mixed planting amplifies damage.
 22,30,6,レタスのフィトンチッドがアオムシ・コナガを忌避する,1,Phytoncides from lettuce repel cabbage white caterpillars and diamondback moths.
 23,30,9,同じアブラナ科でキスジノミハムシ・根こぶ病が共通の天敵。距離を置く,0,Same family; share striped flea beetle and clubroot disease. Keep apart.
@@ -119,7 +118,6 @@ id,crop_id,companion_id,effect,is_positive,effect_en
 118,37,29,ネギの根圏微生物がつる割れ病菌を抑制し、メロンの連作障害を防ぐ,1,Rhizosphere microbes of green onions suppress wilt disease pathogens and prevent melon replant problems
 119,39,1,トマトのソラニンがアスパラガスハムシを忌避し、アスパラガスの根圏が線虫を抑制してトマトを守る相互利益関係,1,Tomato solanine repels asparagus beetles; asparagus roots suppress nematodes that harm tomatoes — mutually beneficial
 120,40,29,ネギの根圏拮抗菌がウリ科に多いつる割れ病・疫病を抑制する,1,Antagonistic bacteria in green onion rhizosphere suppress wilt and blight common in cucurbits
-121,11,29,ネギの拮抗菌が土壌病害を抑制し、玉レタスの根腐れを予防する。浅根と深根の組み合わせで土壌を有効活用できる,1,Green onion's antagonistic bacteria suppress soil diseases and prevent root rot in lettuce. Shallow and deep roots make efficient use of soil
 122,26,53,ニラの根に共生する拮抗菌が土壌病原菌を抑制し、サトイモの疫病・軟腐病を予防する,1,Antagonistic bacteria on chive roots suppress soil pathogens and prevent taro blight and soft rot
 123,41,53,ニラの根圏拮抗菌がウリ科に多い土壌病原菌を抑制し、へちまの立枯れ・根腐れを予防する,1,Rhizosphere antagonistic bacteria of chives suppress cucurbit soil pathogens and prevent damping-off and root rot
 124,42,29,ネギの拮抗菌がアブラナ科に多い軟腐病・根こぶ病を抑制し、チンゲン菜の健全育成を助ける,1,"Green onion antagonistic bacteria suppress soft rot and clubroot common in brassicas, supporting healthy bok choy growth"

@@ -6,7 +6,6 @@ id,cause_id,crop_id,field,op,value,unit,source_id,provisional,locator
 5,6,4,crops.temp_min,<,\N,℃,\N,1,\N
 8,16,9,crops.temp_max,>,\N,℃,\N,1,\N
 9,18,10,crops.temp_max,>,\N,℃,\N,1,\N
-10,20,11,crops.temp_max,>,\N,℃,\N,1,\N
 11,3,14,crops.temp_max,>,\N,℃,\N,1,\N
 12,31,15,air_temp_c,<=,15.0,℃,\N,1,\N
 13,31,15,crops.temp_min,<,\N,℃,\N,1,\N

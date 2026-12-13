@@ -22,8 +22,7 @@ id,symptom,symptom_reading,phase,crop_id,category,lang,provisional,origin
 21,食害が最大のリスク,\N,growing,10,\N,ja,1,既存データからの仮抽出
 22,軟腐病が多発する,\N,growing,10,\N,ja,1,既存データからの仮抽出
 23,徒長・倒伏しやすい,\N,growing,10,\N,ja,1,既存データからの仮抽出
-24,結球せずとう立ちしやすい,\N,growing,11,\N,ja,1,既存データからの仮抽出
-25,結球が小さくなる,\N,growing,11,\N,ja,1,既存データからの仮抽出
+25,結球が小さくなる,\N,growing,6,\N,ja,1,既存データからの仮抽出
 26,食害,\N,growing,12,\N,ja,1,既存データからの仮抽出
 27,蒸れ,\N,growing,12,\N,ja,1,既存データからの仮抽出
 28,うどんこ病・べと病,\N,growing,13,\N,ja,1,既存データからの仮抽出
